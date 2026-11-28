@@ -1,6 +1,6 @@
 {
  "shopDomain": "2zzz0q-zy.myshopify.com",
- "generatedAt": "2026-11-28T07:46:39.047Z",
+ "generatedAt": "2026-11-28T22:48:02.526Z",
  "products": [
   {
    "id": "10455198728472",
@@ -2299,7 +2299,7 @@
    "confirmStock": null,
    "createdAt": "2026-11-15T18:16:13Z",
    "description": "Hatsune Miku T-Most Figure is a 25–30 cm PVC/ABS collectible statue of the virtual singer, featuring detailed design, glossy finishes, and a heart-shaped base, based on an illustra",
-   "status": "available",
+   "status": "sold-out",
    "price": 42.99,
    "currency": "CAD",
    "compareAtPrice": 44.99,
