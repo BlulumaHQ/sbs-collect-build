@@ -12,14 +12,17 @@ import { FramedImage } from "@/components/commerce/FramedImage";
  *   hot      — shelf photo, live in-stock cards (Shopify tag `hot`, else the shop's own stock)
  *   preorder — Levi + Godzilla cards on navy
  */
-type SlideKind = "sale" | "brand" | "hot" | "preorder";
+type SlideKind = "sale" | "assemble" | "brand" | "hot" | "preorder";
 
 /** Black Friday: 15% off everything (Shopify automatic discount) until Nov 30, 11:59 PM Vancouver. */
 const SALE_ENDS = Date.parse("2026-12-01T08:00:00Z");
 const SALE_ON = Date.now() < SALE_ENDS;
 
-const SLIDES: { kind: SlideKind; background: string }[] = [
-  ...(SALE_ON ? [{ kind: "sale" as const, background: "#7A1620" }] : []),
+/** Gundam Assemble takes the lead slot once the Black Friday slide comes down. */
+const ALL_SLIDES: { kind: SlideKind; background: string }[] = [
+  ...(SALE_ON
+    ? [{ kind: "sale" as const, background: "#7A1620" }]
+    : [{ kind: "assemble" as const, background: "#0E1622" }]),
   { kind: "brand", background: "#141414" },
   { kind: "hot", background: "#111111" },
   { kind: "preorder", background: "#172026" },
@@ -36,11 +39,13 @@ function Cta({
   label,
   variant,
   active,
+  search,
 }: {
-  to: "/gundam" | "/guides" | "/shop" | "/preorders";
+  to: "/gundam" | "/guides" | "/shop" | "/preorders" | "/search";
   label: string;
   variant: "red" | "white" | "ghost";
   active: boolean;
+  search?: { q: string };
 }) {
   const style =
     variant === "red"
@@ -51,6 +56,7 @@ function Cta({
   return (
     <Link
       to={to}
+      search={search as never}
       tabIndex={active ? 0 : -1}
       className={`micro inline-flex min-h-[48px] items-center gap-3 px-6 transition-colors duration-200 lg:min-h-[52px] lg:px-7 ${style}`}
     >
@@ -88,6 +94,97 @@ function SaleSlide({ active, first }: { active: boolean; first: boolean }) {
             <Cta to="/gundam" label="Shop Gunpla" variant="ghost" active={active} />
           </div>
         </div>
+      </div>
+    </>
+  );
+}
+
+function ProductCards({ products, active }: { products: CommerceProduct[]; active: boolean }) {
+  return (
+    <ul className="flex gap-3 lg:gap-4">
+      {products.map((p, i) => (
+        <li key={p.id} className={i === 2 ? "hidden sm:block" : undefined}>
+          <Link
+            to="/product/$handle"
+            params={{ handle: p.handle }}
+            tabIndex={active ? 0 : -1}
+            className="group flex w-[150px] flex-col bg-white sm:w-[200px] lg:w-[248px]"
+          >
+            <div className="relative aspect-square w-full overflow-hidden bg-white">
+              <FramedImage
+                src={p.image}
+                frame={p.frame}
+                alt={p.title}
+                className="transition-transform duration-500 group-hover:scale-[1.04]"
+              />
+            </div>
+            <div className="flex flex-col gap-1.5 border-t border-border px-3 pb-3 pt-2.5 lg:px-4 lg:pb-4">
+              <p className="micro-sm clamp-1 text-muted-foreground">{p.vendor}</p>
+              <p className="clamp-2 h-[2.25rem] overflow-hidden text-[13px] font-medium leading-snug text-charcoal lg:h-[2.6rem] lg:text-[15px]">
+                {p.title}
+              </p>
+              <div className="flex items-center justify-between">
+                <span className="font-display text-base font-semibold text-charcoal lg:text-lg">
+                  {formatPrice(p.price, p.currency)}
+                </span>
+                <span className="micro-sm hidden border border-emerald-700 px-1.5 py-0.5 text-emerald-700 sm:inline">
+                  In stock
+                </span>
+              </div>
+            </div>
+          </Link>
+        </li>
+      ))}
+    </ul>
+  );
+}
+
+function AssembleSlide({
+  active,
+  first,
+  products,
+}: {
+  active: boolean;
+  first: boolean;
+  products: CommerceProduct[];
+}) {
+  const Title = first ? "h2" : "p";
+  return (
+    <>
+      <div className="absolute inset-0 bg-[radial-gradient(110%_90%_at_80%_45%,#1E3350_0%,#0E1622_55%,#080C12_100%)]" />
+      {/* tactical-board grid, faded towards the copy */}
+      <div className="absolute inset-0 bg-[linear-gradient(rgba(255,255,255,0.06)_1px,transparent_1px),linear-gradient(90deg,rgba(255,255,255,0.06)_1px,transparent_1px)] bg-[size:56px_56px] [mask-image:linear-gradient(90deg,transparent_0%,black_55%)]" />
+      <p
+        aria-hidden="true"
+        className="pointer-events-none absolute -bottom-10 right-[-2%] hidden select-none font-display text-[220px] font-bold uppercase leading-none tracking-[-0.05em] text-transparent [-webkit-text-stroke:2px_rgba(255,255,255,0.14)] lg:block xl:text-[260px]"
+      >
+        Assemble
+      </p>
+      <div className="container-sbs relative flex h-full flex-col justify-center gap-5 pb-20 sm:gap-6 sm:pb-14 lg:flex-row lg:items-center lg:justify-between lg:gap-12 lg:pb-0">
+        <div className="flex max-w-[520px] flex-col gap-4 lg:gap-5">
+          <div className="hidden sm:block">
+            <Eyebrow>New from Bandai · In stock</Eyebrow>
+          </div>
+          <Title className="font-display text-[40px] font-bold uppercase leading-[0.92] tracking-[-0.02em] text-white sm:text-6xl lg:text-[76px]">
+            Gundam
+            <br />
+            <span className="text-sbs-red">Assemble</span>
+          </Title>
+          <p className="hidden max-w-[460px] text-base leading-relaxed text-white/85 sm:block lg:text-lg">
+            The Gundam tabletop battle game. Build your squad, paint your miniatures, take the fight
+            to the table. Starter set, expansions and paint pack in stock.
+          </p>
+          <div className="flex flex-wrap gap-3 pt-1">
+            <Cta
+              to="/search"
+              search={{ q: "gundam assemble" }}
+              label="Shop Gundam Assemble"
+              variant="red"
+              active={active}
+            />
+          </div>
+        </div>
+        <ProductCards products={products} active={active} />
       </div>
     </>
   );
@@ -160,41 +257,7 @@ function HotSlide({ active, hot }: { active: boolean; hot: CommerceProduct[] }) 
             <Cta to="/shop" label="Shop in-stock" variant="red" active={active} />
           </div>
         </div>
-        <ul className="flex gap-3 lg:gap-4">
-          {hot.map((p, i) => (
-            <li key={p.id} className={i === 2 ? "hidden sm:block" : undefined}>
-              <Link
-                to="/product/$handle"
-                params={{ handle: p.handle }}
-                tabIndex={active ? 0 : -1}
-                className="group flex w-[150px] flex-col bg-white sm:w-[200px] lg:w-[248px]"
-              >
-                <div className="relative aspect-square w-full overflow-hidden bg-white">
-                  <FramedImage
-                    src={p.image}
-                    frame={p.frame}
-                    alt={p.title}
-                    className="transition-transform duration-500 group-hover:scale-[1.04]"
-                  />
-                </div>
-                <div className="flex flex-col gap-1.5 border-t border-border px-3 pb-3 pt-2.5 lg:px-4 lg:pb-4">
-                  <p className="micro-sm clamp-1 text-muted-foreground">{p.vendor}</p>
-                  <p className="clamp-2 h-[2.5rem] text-[13px] font-medium leading-snug text-charcoal lg:text-[15px]">
-                    {p.title}
-                  </p>
-                  <div className="flex items-center justify-between">
-                    <span className="font-display text-base font-semibold text-charcoal lg:text-lg">
-                      {formatPrice(p.price, p.currency)}
-                    </span>
-                    <span className="micro-sm hidden border border-emerald-700 px-1.5 py-0.5 text-emerald-700 sm:inline">
-                      In stock
-                    </span>
-                  </div>
-                </div>
-              </Link>
-            </li>
-          ))}
-        </ul>
+        <ProductCards products={hot} active={active} />
       </div>
     </>
   );
@@ -254,14 +317,26 @@ function PreorderSlide({ active }: { active: boolean }) {
 
 const INTERVAL = 6000;
 
-export function HeroCarousel({ hot }: { hot: CommerceProduct[] }) {
+export function HeroCarousel({
+  hot,
+  assemble,
+}: {
+  hot: CommerceProduct[];
+  assemble: CommerceProduct[];
+}) {
+  // Drop the Assemble slide if the products ever sell out.
+  const SLIDES = ALL_SLIDES.filter((s) => s.kind !== "assemble" || assemble.length > 0);
   const [index, setIndex] = useState(0);
   const [paused, setPaused] = useState(false);
   const touchX = useRef<number | null>(null);
 
-  const go = useCallback((next: number) => {
-    setIndex(((next % SLIDES.length) + SLIDES.length) % SLIDES.length);
-  }, []);
+  const count = SLIDES.length;
+  const go = useCallback(
+    (next: number) => {
+      setIndex(((next % count) + count) % count);
+    },
+    [count],
+  );
 
   useEffect(() => {
     if (paused) return undefined;
@@ -273,12 +348,12 @@ export function HeroCarousel({ hot }: { hot: CommerceProduct[] }) {
     }
     const onVisibility = () => setPaused(document.hidden);
     document.addEventListener("visibilitychange", onVisibility);
-    const id = window.setInterval(() => setIndex((i) => (i + 1) % SLIDES.length), INTERVAL);
+    const id = window.setInterval(() => setIndex((i) => (i + 1) % count), INTERVAL);
     return () => {
       window.clearInterval(id);
       document.removeEventListener("visibilitychange", onVisibility);
     };
-  }, [paused]);
+  }, [paused, count]);
 
   return (
     <section
@@ -321,6 +396,8 @@ export function HeroCarousel({ hot }: { hot: CommerceProduct[] }) {
             >
               {slide.kind === "sale" ? (
                 <SaleSlide active={active} first={i === 0} />
+              ) : slide.kind === "assemble" ? (
+                <AssembleSlide active={active} first={i === 0} products={assemble} />
               ) : slide.kind === "brand" ? (
                 <BrandSlide active={active} first={i === 0} />
               ) : slide.kind === "hot" ? (

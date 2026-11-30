@@ -147,7 +147,7 @@ export const Route = createFileRoute("/")({
 });
 
 function HomePage() {
-  const { hot, featured, newArrivals, preorders, onSale, total } = Route.useLoaderData();
+  const { hot, assemble, featured, newArrivals, preorders, onSale, total } = Route.useLoaderData();
   const categories = useVisibleCategories();
   const newCount = useSiteSummary().newArrivals;
   const homeSeries = HOME_SERIES.map((entry) => ({
@@ -157,7 +157,7 @@ function HomePage() {
 
   return (
     <>
-      <HeroCarousel hot={hot} />
+      <HeroCarousel hot={hot} assemble={assemble} />
       <InfoStrip />
 
       {/* 03 — SHOP BY CATEGORY */}

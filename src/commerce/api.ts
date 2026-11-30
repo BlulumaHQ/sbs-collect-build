@@ -87,6 +87,7 @@ export const fetchSiteSummary = createServerFn({ method: "GET" }).handler(
 /** Everything the home page lists. */
 export const fetchHome = createServerFn({ method: "GET" }).handler(async () => ({
   hot: catalog.getHotProducts(3),
+  assemble: catalog.getGundamAssembleProducts(3),
   newArrivals: catalog.getNewArrivals(8),
   featured: catalog.getFeaturedProducts(),
   preorders: catalog.getPreorderProducts().slice(0, 4),
