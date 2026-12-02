@@ -107,6 +107,11 @@ export const fetchProductsByIds = createServerFn({ method: "GET" })
   .validator((ids: string[]) => ids.slice(0, 24))
   .handler(async ({ data }) => catalog.getProductsByIds(data));
 
+/** Cheap add-ons for the cart drawer (helps reach free shipping). */
+export const fetchCartAddOns = createServerFn({ method: "GET" })
+  .validator((ids: string[]) => ids.slice(0, 50))
+  .handler(async ({ data }) => catalog.getCartAddOns(data));
+
 /** Quick search for the header overlay. */
 export const fetchSearchSuggestions = createServerFn({ method: "GET" })
   .validator((q: string) => q.slice(0, 80))

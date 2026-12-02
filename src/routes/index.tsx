@@ -11,6 +11,7 @@ import { PopularBrands } from "@/components/home/PopularBrands";
 import { StoreInfo } from "@/components/home/StoreInfo";
 import { GundamGrades } from "@/components/home/GundamGrades";
 import { BeginnersCorner } from "@/components/home/BeginnersCorner";
+import { Newsletter } from "@/components/home/Newsletter";
 
 const HOME_SERIES: {
   name: string;
@@ -148,7 +149,8 @@ export const Route = createFileRoute("/")({
 
 function HomePage() {
   const { hot, assemble, featured, newArrivals, preorders, onSale, total } = Route.useLoaderData();
-  const categories = useVisibleCategories();
+  // Thin categories (e.g. a handful of apparel items) stay in the menu but not on the home grid.
+  const categories = useVisibleCategories().filter((c) => c.count >= 10);
   const newCount = useSiteSummary().newArrivals;
   const homeSeries = HOME_SERIES.map((entry) => ({
     ...entry,
@@ -328,7 +330,7 @@ function HomePage() {
               >
                 <img
                   src={entry.image}
-                  alt=""
+                  alt={`${entry.name} collection`}
                   loading="lazy"
                   className="absolute inset-0 h-full w-full object-cover transition-transform duration-500 ease-out group-hover:scale-[1.05]"
                 />
@@ -350,6 +352,7 @@ function HomePage() {
       <RecentlyViewed index="10" />
 
       {/* NEWSLETTER */}
+      <Newsletter />
     </>
   );
 }

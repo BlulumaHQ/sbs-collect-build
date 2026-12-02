@@ -56,14 +56,16 @@ function CategoryPage() {
 
   return (
     <div>
-      <div className="container-sbs py-10 lg:py-14">
+      <div className="container-sbs py-6 sm:py-10 lg:py-14">
         <Breadcrumbs items={[{ label: "Shop", to: "/shop" }, { label: category.name }]} />
-        <div className="mt-6">
+        <div className="mt-6 hidden sm:block">
           <SBSBuildRail index="01" label={`${category.name} Index`} />
         </div>
-        <h1 className="mt-5 font-display text-4xl md:text-6xl">{category.name}</h1>
+        <h1 className="mt-4 font-display text-3xl sm:mt-5 sm:text-4xl md:text-6xl">
+          {category.name}
+        </h1>
         {CATEGORY_COPY[category.slug] ? (
-          <p className="mt-4 max-w-2xl text-[17px] leading-relaxed text-muted-foreground">
+          <p className="mt-3 max-w-2xl text-[15px] leading-relaxed text-muted-foreground max-sm:clamp-2 sm:mt-4 sm:text-[17px]">
             {CATEGORY_COPY[category.slug]!.intro}
           </p>
         ) : null}
@@ -85,7 +87,7 @@ function CategoryPage() {
           </div>
         ) : null}
 
-        <div className="mt-10">
+        <div className="mt-6 sm:mt-10">
           <CatalogueBrowser data={page} search={search} onChange={onChange} />
         </div>
       </div>

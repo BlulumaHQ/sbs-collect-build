@@ -21,6 +21,8 @@ import { RecentlyViewed } from "@/components/commerce/RecentlyViewed";
 import { STORE } from "@/config/store";
 import { useEstimatedReadyDate } from "@/lib/ready-date";
 import { JsonLd } from "@/components/JsonLd";
+import { DeadlineNotice } from "@/components/commerce/DeadlineNotice";
+import { TrustLine } from "@/components/commerce/TrustLine";
 import { gradeName, gundamSeriesName } from "@/commerce/attributes";
 
 /** Meta description: the Shopify description when there is one, else the attribute summary. */
@@ -323,6 +325,26 @@ function ProductDetailPage() {
             >
               {ctaLabel(product)}
             </button>
+
+            {product.status === "available" || product.status === "last-one" ? (
+              <p className="mt-3 flex items-center gap-2 text-sm font-medium text-emerald-700">
+                <span
+                  className="inline-block h-2 w-2 rounded-full bg-emerald-600"
+                  aria-hidden="true"
+                />
+                {product.status === "last-one" ? "Only 1 left" : "In stock"}
+              </p>
+            ) : null}
+
+            <div className="mt-5">
+              <TrustLine />
+            </div>
+
+            {product.status !== "preorder" ? (
+              <div className="mt-5 empty:hidden">
+                <DeadlineNotice variant="box" />
+              </div>
+            ) : null}
 
             <ul className="mt-6 space-y-2 text-sm text-muted-foreground">
               {product.confirmStock && product.status !== "preorder" ? (

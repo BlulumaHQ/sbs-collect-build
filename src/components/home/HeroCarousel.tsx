@@ -120,7 +120,7 @@ function ProductCards({ products, active }: { products: CommerceProduct[]; activ
             </div>
             <div className="flex flex-col gap-1.5 border-t border-border px-3 pb-3 pt-2.5 lg:px-4 lg:pb-4">
               <p className="micro-sm clamp-1 text-muted-foreground">{p.vendor}</p>
-              <p className="clamp-2 h-[2.25rem] overflow-hidden text-[13px] font-medium leading-snug text-charcoal lg:h-[2.6rem] lg:text-[15px]">
+              <p className="clamp-3 h-[3.4rem] overflow-hidden text-[13px] font-medium leading-snug text-charcoal sm:clamp-2 sm:h-[2.25rem] lg:h-[2.6rem] lg:text-[15px]">
                 {p.title}
               </p>
               <div className="flex items-center justify-between">
@@ -381,7 +381,7 @@ export function HeroCarousel({
         touchX.current = null;
       }}
     >
-      <h1 className="sr-only">Featured campaigns</h1>
+      <h1 className="sr-only">Gundam model kits, figures and collectibles in Vancouver</h1>
       <div className="relative h-[560px] w-full sm:h-[600px] lg:h-[680px]">
         {SLIDES.map((slide, i) => {
           const active = i === index;

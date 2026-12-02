@@ -217,7 +217,6 @@ for (const [oldHandle, current] of Object.entries(RENAMED_HANDLES)) {
   if (p && !byHandle.has(oldHandle)) byHandle.set(oldHandle, p);
 }
 
-
 /** Current month in Vancouver, "YYYY-MM". */
 function thisMonth(): string {
   return new Intl.DateTimeFormat("en-CA", { timeZone: "America/Vancouver" })
@@ -278,6 +277,37 @@ export function getNewArrivals(limit = 8): CommerceProduct[] {
     [picks[i], picks[j]] = [picks[j]!, picks[i]!];
   }
   return picks.slice(0, limit);
+}
+
+/**
+ * Cart "add to reach free shipping": cheap in-stock hobby supplies (tools and markers first),
+ * excluding what's already in the cart. Same picks for everyone so the drawer doesn't jump.
+ */
+export function getCartAddOns(cartIds: string[], limit = 4): CommerceProduct[] {
+  const inCart = new Set(cartIds);
+  const rank: Record<string, number> = {
+    Tools: 0,
+    "Brushes & Markers": 1,
+    Paints: 2,
+    Finishing: 3,
+  };
+  return listed
+    .filter(
+      (p) =>
+        p.category === "Hobby Supplies" &&
+        (p.status === "available" || p.status === "last-one") &&
+        p.price >= 6 &&
+        p.price <= 30 &&
+        !inCart.has(p.id) &&
+        !p.confirmStock,
+    )
+    .sort(
+      (a, b) =>
+        Number(Boolean(b.featured)) - Number(Boolean(a.featured)) ||
+        (rank[a.subcategory ?? ""] ?? 9) - (rank[b.subcategory ?? ""] ?? 9) ||
+        a.price - b.price,
+    )
+    .slice(0, limit);
 }
 
 export function getAllProducts(): CommerceProduct[] {

@@ -1,12 +1,16 @@
-import { useState } from "react";
+import { useRef, useState } from "react";
+import { subscribeNewsletter } from "@/lib/newsletter-api";
 
 export function Newsletter() {
   const [firstName, setFirstName] = useState("");
   const [email, setEmail] = useState("");
   const [done, setDone] = useState(false);
   const [error, setError] = useState<string | null>(null);
+  const [busy, setBusy] = useState(false);
+  const [trap, setTrap] = useState("");
+  const opened = useRef(Date.now());
 
-  const submit = (e: React.FormEvent) => {
+  const submit = async (e: React.FormEvent) => {
     e.preventDefault();
     if (!firstName.trim()) {
       setError("Please enter your first name.");
@@ -17,16 +21,27 @@ export function Newsletter() {
       return;
     }
     setError(null);
-    setDone(true);
+    setBusy(true);
+    try {
+      const res = await subscribeNewsletter({
+        data: { firstName, email, website: trap, elapsed: Date.now() - opened.current },
+      });
+      if (res.ok) setDone(true);
+      else setError("Sorry, that didn't go through. Please try again.");
+    } catch {
+      setError("Sorry, that didn't go through. Please try again.");
+    } finally {
+      setBusy(false);
+    }
   };
 
   return (
-    <section className="bg-charcoal py-16 text-white lg:py-20">
+    <section className="border-b border-white/10 bg-charcoal py-16 text-white lg:py-20">
       <div className="container-sbs grid gap-10 lg:grid-cols-[1fr_1.1fr] lg:items-center lg:gap-16">
         <div>
           <h2 className="font-display text-[32px] text-white lg:text-[40px]">Join the Society.</h2>
           <p className="mt-4 max-w-lg text-[16px] leading-relaxed text-white/70">
-            Get updates on new arrivals, preorders, collector releases and store news.
+            Be first to hear about new arrivals and preorders before they sell out. No spam.
           </p>
         </div>
 
@@ -58,8 +73,22 @@ export function Newsletter() {
                 maxLength={120}
                 className="h-13 border border-white/20 bg-white/5 px-4 py-3.5 text-[15px] text-white outline-none placeholder:text-white/45 focus:border-sbs-red"
               />
-              <button type="submit" className="btn-primary-sbs">
-                Sign me up
+              <input
+                type="text"
+                name="website"
+                tabIndex={-1}
+                autoComplete="off"
+                aria-hidden="true"
+                value={trap}
+                onChange={(e) => setTrap(e.target.value)}
+                className="hidden"
+              />
+              <button
+                type="submit"
+                disabled={busy}
+                className="btn-primary-sbs whitespace-nowrap disabled:opacity-60"
+              >
+                {busy ? "Signing up…" : "Sign me up"}
               </button>
             </div>
             {error ? <p className="mt-3 text-sm text-white/80">{error}</p> : null}

@@ -4,6 +4,9 @@ import { getCheckoutUrl } from "@/commerce/adapter";
 import { formatPrice } from "@/commerce/format";
 import { ProductStatusBadge } from "@/components/commerce/ProductStatusBadge";
 import { FreeShippingBar } from "@/components/commerce/FreeShippingBar";
+import { CartAddOns } from "@/components/commerce/CartAddOns";
+import { DeadlineNotice } from "@/components/commerce/DeadlineNotice";
+import { TrustLine } from "@/components/commerce/TrustLine";
 import { useDialog } from "@/lib/use-dialog";
 import { useEstimatedReadyDate } from "@/lib/ready-date";
 
@@ -17,7 +20,13 @@ export function CartDrawer() {
   if (!drawerOpen) return null;
 
   return (
-    <div ref={dialogRef} className="fixed inset-0 z-[80]" role="dialog" aria-modal="true" aria-label="Cart">
+    <div
+      ref={dialogRef}
+      className="fixed inset-0 z-[80]"
+      role="dialog"
+      aria-modal="true"
+      aria-label="Cart"
+    >
       <button
         type="button"
         aria-label="Close cart"
@@ -27,7 +36,9 @@ export function CartDrawer() {
       />
       <aside className="absolute right-0 top-0 flex h-full w-full max-w-md flex-col border-l border-border bg-card">
         <header className="flex items-center justify-between border-b border-border px-5 py-4">
-          <h2 className="micro text-foreground">Cart / {count} {count === 1 ? "item" : "items"}</h2>
+          <h2 className="micro text-foreground">
+            Cart / {count} {count === 1 ? "item" : "items"}
+          </h2>
           <button
             type="button"
             data-autofocus
@@ -92,6 +103,7 @@ export function CartDrawer() {
               ))}
             </ul>
           )}
+          <CartAddOns />
         </div>
 
         <footer className="border-t border-border px-5 py-5">
@@ -100,6 +112,9 @@ export function CartDrawer() {
               <FreeShippingBar subtotal={subtotal} currency={currency} />
             </div>
           ) : null}
+          <div className="mb-4 empty:hidden">
+            <DeadlineNotice variant="box" />
+          </div>
           <div className="flex items-center justify-between">
             <span className="micro text-muted-foreground">Subtotal</span>
             <span className="font-display text-lg">{formatPrice(subtotal, currency)}</span>
@@ -122,12 +137,17 @@ export function CartDrawer() {
           <p className="mt-3 text-xs leading-relaxed text-muted-foreground">
             {readyDate ? (
               <>
-                <strong className="text-foreground">In-stock items estimated ready {readyDate}.</strong>{" "}
+                <strong className="text-foreground">
+                  In-stock items estimated ready {readyDate}.
+                </strong>{" "}
               </>
             ) : null}
             Pickup orders: please wait for our ready email before coming in. Secure checkout by
             Shopify; ships across Canada (free on CA$300+).
           </p>
+          <div className="mt-3">
+            <TrustLine compact />
+          </div>
         </footer>
       </aside>
     </div>

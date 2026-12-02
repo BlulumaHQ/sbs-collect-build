@@ -8,6 +8,7 @@ import { useCart } from "@/commerce/cart";
 import { formatMoneyCAD } from "@/commerce/format";
 import { usePrimaryCategories } from "./taxonomy";
 import { STORE } from "@/config/store";
+import { DeadlineNotice } from "@/components/commerce/DeadlineNotice";
 
 const NAV_SLUGS = ["figures", "model-kits", "hobby-supplies"];
 
@@ -82,7 +83,7 @@ export function SiteHeader() {
                 href={`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(STORE.mapsQuery)}`}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="flex items-center gap-1.5 text-[13px] text-white/75 hover:text-white"
+                className="hidden items-center gap-1.5 text-[13px] text-white/75 hover:text-white sm:flex"
               >
                 <MapPin size={14} aria-hidden="true" />
                 <span className="truncate">
@@ -92,6 +93,12 @@ export function SiteHeader() {
                   <span className="sm:hidden">Vancouver, BC</span>
                 </span>
               </a>
+              <Link
+                to="/shipping-information"
+                className="truncate text-[13px] text-white/75 hover:text-white sm:hidden"
+              >
+                Free shipping on CA$300+
+              </Link>
               <span className="hidden h-3 w-px bg-white/20 sm:block" aria-hidden="true" />
               <a
                 href={STORE.phoneHref}
@@ -118,6 +125,8 @@ export function SiteHeader() {
             </div>
           </div>
         </div>
+
+        <DeadlineNotice variant="bar" />
 
         {/* TIER 2 — brand + search + cart */}
         <div className="border-b border-border bg-card">

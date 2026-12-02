@@ -4,6 +4,13 @@ import { CATEGORY_ORDER } from "@/commerce/adapter";
 import { GUNPLA_GRADES, GUNDAM_SERIES } from "@/commerce/attributes";
 import { matches } from "@/commerce/multi";
 
+const STATUS_RANK: Record<CommerceProduct["status"], number> = {
+  available: 0,
+  "last-one": 0,
+  preorder: 1,
+  "sold-out": 2,
+};
+
 export function sortProducts(
   products: CommerceProduct[],
   sort: ShopSearch["sort"],
@@ -31,8 +38,13 @@ export function sortProducts(
           (b.createdAt ?? "").localeCompare(a.createdAt ?? ""),
       );
     default:
-      // "Featured": products tagged `featured` in Shopify first, then the rest in catalogue order.
-      return list.sort((a, b) => Number(Boolean(b.featured)) - Number(Boolean(a.featured)));
+      // "Featured": products tagged `featured` in Shopify first, then in-stock items (real photos)
+      // before preorders (often "NOW PRINTING" placeholders) and sold-out, else catalogue order.
+      return list.sort(
+        (a, b) =>
+          Number(Boolean(b.featured)) - Number(Boolean(a.featured)) ||
+          STATUS_RANK[a.status] - STATUS_RANK[b.status],
+      );
   }
 }
 

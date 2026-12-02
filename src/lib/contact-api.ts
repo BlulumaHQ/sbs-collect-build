@@ -82,18 +82,47 @@ export const sendContactMessage = createServerFn({ method: "POST" })
       b64(body).replace(/.{76}/g, "$&\r\n"),
     ].join("\r\n");
 
-    try {
-      const { env } = (await import(/* @vite-ignore */ CF_WORKERS)) as unknown as {
-        env: { SEND_EMAIL?: { send: (m: unknown) => Promise<void> } };
-      };
-      const { EmailMessage } = (await import(/* @vite-ignore */ CF_EMAIL)) as unknown as {
-        EmailMessage: new (from: string, to: string, raw: string) => unknown;
-      };
-      if (!env.SEND_EMAIL) throw new Error("SEND_EMAIL binding missing");
-      await env.SEND_EMAIL.send(new EmailMessage(FROM, TO, raw));
-      return { ok: true };
-    } catch (err) {
-      console.error("contact form send failed", err);
-      return { ok: false, error: "send-failed" };
-    }
+    const sent = await sendToShop(raw);
+    return sent ? { ok: true } : { ok: false, error: "send-failed" };
   });
+
+/** Sends a raw MIME message to the shop inbox through Cloudflare Email Routing. */
+export async function sendToShop(raw: string): Promise<boolean> {
+  try {
+    const { env } = (await import(/* @vite-ignore */ CF_WORKERS)) as unknown as {
+      env: { SEND_EMAIL?: { send: (m: unknown) => Promise<void> } };
+    };
+    const { EmailMessage } = (await import(/* @vite-ignore */ CF_EMAIL)) as unknown as {
+      EmailMessage: new (from: string, to: string, raw: string) => unknown;
+    };
+    if (!env.SEND_EMAIL) throw new Error("SEND_EMAIL binding missing");
+    await env.SEND_EMAIL.send(new EmailMessage(FROM, TO, raw));
+    return true;
+  } catch (err) {
+    console.error("shop email send failed", err);
+    return false;
+  }
+}
+
+/** Builds a plain-text email from the website to the shop. */
+export function shopEmail(
+  subject: string,
+  body: string,
+  replyTo?: { name: string; email: string },
+) {
+  return [
+    `From: ${encodeHeader("SBS Website")} <${FROM}>`,
+    `To: <${TO}>`,
+    replyTo ? `Reply-To: ${encodeHeader(replyTo.name)} <${replyTo.email}>` : null,
+    `Subject: ${encodeHeader(subject)}`,
+    `Message-ID: <${crypto.randomUUID()}@secretbuilderssociety.ca>`,
+    `Date: ${new Date().toUTCString()}`,
+    "MIME-Version: 1.0",
+    'Content-Type: text/plain; charset="UTF-8"',
+    "Content-Transfer-Encoding: base64",
+    "",
+    b64(body).replace(/.{76}/g, "$&\r\n"),
+  ]
+    .filter((l) => l !== null)
+    .join("\r\n");
+}
