@@ -1,6 +1,6 @@
 {
  "shopDomain": "2zzz0q-zy.myshopify.com",
- "generatedAt": "2026-12-03T18:12:58.657Z",
+ "generatedAt": "2026-12-03T20:50:31.727Z",
  "products": [
   {
    "id": "10455198728472",
@@ -2164,7 +2164,7 @@
    "confirmStock": null,
    "createdAt": "2026-11-15T18:01:40Z",
    "description": "Assemble this detailed, snap-fit Lugia model kit from Bandai Hobby, featuring articulation and a wing-flapping mechanism. Perfect for fans, it includes all pieces and a display stand.",
-   "status": "available",
+   "status": "sold-out",
    "price": 16.99,
    "currency": "CAD",
    "compareAtPrice": 18.99,
