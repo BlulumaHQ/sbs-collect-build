@@ -1,6 +1,6 @@
 {
  "shopDomain": "2zzz0q-zy.myshopify.com",
- "generatedAt": "2026-12-03T20:50:31.727Z",
+ "generatedAt": "2026-12-03T20:56:03.027Z",
  "products": [
   {
    "id": "10455198728472",
@@ -174260,6 +174260,48 @@
     "x": 28.77,
     "y": 50,
     "rw": 1100
+   },
+   "hoverFrame": null
+  },
+  {
+   "id": "10632239972632",
+   "handle": "plamod-preorder-5069369",
+   "title": "Pokemon Model Kit QUICK!! 24 PICHU",
+   "vendor": "BANDAI HOBBY",
+   "category": "Model Kits",
+   "subcategory": "Character Kits",
+   "series": "Pokémon",
+   "franchise": null,
+   "grade": null,
+   "gundamSeries": null,
+   "newArrival": null,
+   "featured": null,
+   "hot": null,
+   "confirmStock": null,
+   "createdAt": "2026-11-26T01:02:40Z",
+   "description": "The BANDAI HOBBY Pokémon Model Kit QUICK!! 24 PICHU is an easy-to-assemble, snap-together model featuring pre-colored plastic parts that capture Pichu's playful look, perfect for fans of all skill levels.\n\n- Manufacturer: BANDAI HOBBY\n\n- Series: Pokémon\n\n- Expected release: Restock - date to be confirmed\n\n- Pre-order closes: 2026-12-01",
+   "status": "preorder",
+   "price": 16.99,
+   "currency": "CAD",
+   "compareAtPrice": null,
+   "sku": "5069369",
+   "upc": "4573102693693",
+   "variantId": "53437971136792",
+   "image": "https://cdn.shopify.com/s/files/1/1006/2594/0760/files/F0AE6CF6-47EB-11F0-B6CF-C3D531B05B73-L.png?v=1795654962",
+   "images": [
+    "https://cdn.shopify.com/s/files/1/1006/2594/0760/files/F0AE6CF6-47EB-11F0-B6CF-C3D531B05B73-L.png?v=1795654962"
+   ],
+   "estimatedRelease": null,
+   "preorderDeadline": null,
+   "staffPick": null,
+   "frame": {
+    "m": "b",
+    "bg": "#ffffff",
+    "w": 87.59,
+    "h": 87.59,
+    "l": 11.18,
+    "t": 6.2,
+    "rw": 700
    },
    "hoverFrame": null
   },
