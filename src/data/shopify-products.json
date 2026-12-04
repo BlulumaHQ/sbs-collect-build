@@ -1,6 +1,6 @@
 {
  "shopDomain": "2zzz0q-zy.myshopify.com",
- "generatedAt": "2026-12-04T11:36:00.294Z",
+ "generatedAt": "2026-12-04T23:35:57.430Z",
  "products": [
   {
    "id": "10455198728472",
@@ -183,7 +183,7 @@
    "confirmStock": null,
    "createdAt": "2026-10-03T21:05:54Z",
    "description": "The GBFT Pandagguy is a cute, snap-fit model kit from BANDAI HOBBY's HGPG line, featuring a panda-themed design with colorful molded parts and poseable joints. It includes a display stand, a bamboo accessory, and expression stickers for easy, customizable building.",
-   "status": "available",
+   "status": "sold-out",
    "price": 10.99,
    "currency": "CAD",
    "compareAtPrice": 14.99,
