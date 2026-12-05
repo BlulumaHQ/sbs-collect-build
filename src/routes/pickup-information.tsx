@@ -1,5 +1,6 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
+import { DeadlineNotice } from "@/components/commerce/DeadlineNotice";
 import { SBSBuildRail } from "@/components/SBSBuildRail";
 import { MAPS_DIRECTIONS_URL, STORE } from "@/config/store";
 
@@ -37,6 +38,9 @@ function PickupPage() {
         </Link>
         . All prices are in Canadian dollars (CAD).
       </p>
+      <div className="mt-6 max-w-2xl">
+        <DeadlineNotice variant="box" />
+      </div>
 
       <div className="mt-12 grid gap-10 md:grid-cols-2">
         <Block title="Pickup location">
