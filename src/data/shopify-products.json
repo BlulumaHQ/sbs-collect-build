@@ -1,6 +1,6 @@
 {
  "shopDomain": "2zzz0q-zy.myshopify.com",
- "generatedAt": "2026-12-05T23:20:55.200Z",
+ "generatedAt": "2026-12-06T04:02:55.107Z",
  "products": [
   {
    "id": "10455198728472",
@@ -152166,57 +152166,6 @@
     "x": 50,
     "y": 84.09,
     "rw": 800
-   }
-  },
-  {
-   "id": "10618754171160",
-   "handle": "plamod-preorder-koto-pv270",
-   "title": "Hinamori Amu School Uniform ver.",
-   "vendor": "KOTOBUKIYA",
-   "category": "Figures",
-   "subcategory": null,
-   "series": "Shugo Chara!",
-   "franchise": null,
-   "grade": null,
-   "gundamSeries": null,
-   "newArrival": null,
-   "featured": null,
-   "hot": null,
-   "confirmStock": null,
-   "createdAt": "2026-11-20T10:30:49Z",
-   "description": "Celebrate Shugo Chara!'s 20th anniversary with a detailed figure of Amu Hinamori, capturing her iconic look from the anime, including her pink hair, school uniform, and vibrant pose.\n\n- Manufacturer: KOTOBUKIYA\n\n- Series: Shugo Chara!\n\n- Expected release: Restock - date to be confirmed\n\n- Pre-order closes: 2026-12-05",
-   "status": "preorder",
-   "price": 241.99,
-   "currency": "CAD",
-   "compareAtPrice": null,
-   "sku": "KOTO-PV270",
-   "upc": "4934054064311",
-   "variantId": "53360662053144",
-   "image": "https://cdn.shopify.com/s/files/1/1006/2594/0760/files/51ae2f04-5cb1-411a-a770-cbc7daaed1f5.png?v=1795180668",
-   "images": [
-    "https://cdn.shopify.com/s/files/1/1006/2594/0760/files/51ae2f04-5cb1-411a-a770-cbc7daaed1f5.png?v=1795180668",
-    "https://cdn.shopify.com/s/files/1/1006/2594/0760/files/208bdd3a-059e-4853-a3be-c78466619c54.png?v=1795180536",
-    "https://cdn.shopify.com/s/files/1/1006/2594/0760/files/97fff66a-d0ec-4db9-a7a5-1f500e062391.png?v=1795180660",
-    "https://cdn.shopify.com/s/files/1/1006/2594/0760/files/5337dc6f-8989-4896-b788-21b5fa687bb9.png?v=1795180647",
-    "https://cdn.shopify.com/s/files/1/1006/2594/0760/files/e0c9798c-c395-43b6-8ff2-63a94601f1b2.png?v=1795180535"
-   ],
-   "estimatedRelease": null,
-   "preorderDeadline": null,
-   "staffPick": null,
-   "frame": {
-    "m": "c",
-    "x": 38.36,
-    "y": 50,
-    "rw": 1100
-   },
-   "hoverFrame": {
-    "m": "b",
-    "bg": "#ffe5f1",
-    "w": 59.63,
-    "h": 89.25,
-    "l": 19.17,
-    "t": 3.75,
-    "rw": 500
    }
   },
   {
