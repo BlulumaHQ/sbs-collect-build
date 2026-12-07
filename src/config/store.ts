@@ -22,19 +22,19 @@ export const STORE = {
   currencyLabel: "Canada (CAD $)",
   mapsQuery: "1395 Commercial Drive, Vancouver, BC",
   hours: [
-    { day: "Fri – Sun", time: "12 PM – 7 PM" },
-    { day: "Mon – Thu", time: "Closed" },
+    { day: "Mon – Tue", time: "10 AM – 6 PM" },
+    { day: "Wed – Sun", time: "Closed" },
   ],
   /** One wording for pickup timing everywhere (FAQ, pickup page, product page, cart). */
   pickupLeadTime:
-    "Orders placed by Sunday 11:59 PM (Pacific) are expected to be ready that coming Friday; orders placed from Monday on are expected the Friday after. Please wait for our email saying your order is ready before coming in — no same-day pickup.",
+    "Pickup is on Monday or Tuesday, 10 AM – 6 PM. Orders placed by Sunday 11:59 PM (Pacific) are expected to be ready from the Monday after next; orders placed from Monday on are expected a week later. Please wait for our email saying your order is ready before coming in — no same-day pickup.",
   /** One wording for the ship/ready rule in short spots (product page, cart). */
-  orderCutoff: "Order by Sunday 11:59 PM (Pacific) for the coming Friday; orders from Monday on are ready the Friday after.",
+  orderCutoff: "We ship and hand over pickups on Mondays and Tuesdays. Order by Sunday 11:59 PM (Pacific) to be ready from the Monday after next.",
   /** Holidays or supplier delays: push every estimated ready date back this many weeks. */
   fulfilmentDelayWeeks: 0,
   /** One wording for walk-in visits everywhere. */
   walkIn:
-    "Walk-ins are welcome Friday–Sunday, 12–7 PM, to browse our in-store shelves. We keep a small curated selection in store — most of the online catalogue is ordered in for you.",
+    "Walk-ins are welcome Monday and Tuesday, 10 AM – 6 PM, to browse our in-store shelves. We keep a small curated selection in store — most of the online catalogue is ordered in for you.",
   /** The shop's social accounts (no TikTok or X yet). */
   social: [
     { label: "Instagram", handle: "@secretbuilderssociety", href: "https://www.instagram.com/secretbuilderssociety/" },

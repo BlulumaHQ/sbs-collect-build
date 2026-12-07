@@ -251,7 +251,7 @@ function HotSlide({ active, hot }: { active: boolean; hot: CommerceProduct[] }) 
             On Our Shelf
           </p>
           <p className="hidden text-lg leading-relaxed text-white/85 sm:block">
-            Picked by the shop — ready to ship this Friday or grab in store this weekend.
+            Picked by the shop — ready to ship Monday or grab in store Mon–Tue.
           </p>
           <div className="pt-1">
             <Cta to="/shop" label="Shop in-stock" variant="red" active={active} />

@@ -3,10 +3,11 @@ import { STORE } from "@/config/store";
 import { SUPPLIER_CLOSURES, type SupplierClosure } from "@/config/supplier-closures";
 
 /**
- * Supplier order cycle: order cut-off is Sunday 23:59 Vancouver time (the end of the store's
- * Fri–Sun week); the shop orders from the supplier and the order is ready that Friday. So an
- * order placed Monday–Sunday is ready the Friday after the next Sunday cut-off. Early arrivals are a bonus the shop tells
- * customers about itself — the site only ever promises this date.
+ * Supplier order cycle (from Dec 2026): order cut-off is Sunday 23:59 Vancouver time; the shop
+ * orders from the supplier on Monday and collects that week (Wed–Sun at AniToy). The store is
+ * open Mon–Tue only, so the order ships / is ready for pickup the following Monday or Tuesday.
+ * Early arrivals are a bonus the shop tells customers about itself — the site only ever
+ * promises this date.
  */
 const TZ = "America/Vancouver";
 
@@ -32,11 +33,11 @@ function supplierClosed(date: Date, closures: SupplierClosure[]): boolean {
 }
 
 /**
- * The estimated ready/ship Friday for an in-stock order placed at `now`, as a UTC-noon Date.
- * If the supplier is closed on that Friday (pickup day) or its Monday (order day), the date
- * moves to the next Friday when both are open.
+ * The estimated ready/ship Monday for an in-stock order placed at `now`, as a UTC-noon Date.
+ * The supplier week is the Monday (order day) to Friday (last collection day) before it; if the
+ * supplier is closed on either, the date moves a week later until both are open.
  */
-export function estimatedReadyFriday(
+export function estimatedReadyDate(
   now: Date = new Date(),
   closures: SupplierClosure[] = SUPPLIER_CLOSURES,
 ): Date {
@@ -50,6 +51,8 @@ export function estimatedReadyFriday(
     if (!supplierClosed(date, closures) && !supplierClosed(monday, closures)) break;
     date.setUTCDate(date.getUTCDate() + 7);
   }
+  // `date` is the supplier-week Friday; the store hands orders over on the next Monday.
+  date.setUTCDate(date.getUTCDate() + 3);
   return date;
 }
 
@@ -65,6 +68,6 @@ export function formatReadyDate(date: Date): string {
 /** Client-only (the date depends on "now"), so the server never renders a stale date. */
 export function useEstimatedReadyDate(): string | null {
   const [label, setLabel] = useState<string | null>(null);
-  useEffect(() => setLabel(formatReadyDate(estimatedReadyFriday())), []);
+  useEffect(() => setLabel(formatReadyDate(estimatedReadyDate())), []);
   return label;
 }

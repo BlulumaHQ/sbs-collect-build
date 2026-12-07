@@ -21,9 +21,9 @@ export function InfoStrip() {
             <Clock className="text-sbs-red" size={20} aria-hidden="true" />
             <h2 className="mt-3 font-display text-[17px] leading-tight">Store Hours</h2>
             <p className="mt-1.5 text-[15px] leading-relaxed text-muted-foreground">
-              Fri–Sun 12 PM–7 PM
+              Mon–Tue 10 AM–6 PM
               <br />
-              Mon–Thu Closed
+              Wed–Sun Closed
             </p>
           </div>
 

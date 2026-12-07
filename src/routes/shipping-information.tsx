@@ -6,7 +6,7 @@ import { STORE } from "@/config/store";
 
 const TITLE = "Shipping & Pickup Policy | Secret Builders Society";
 const DESCRIPTION =
-  "Secret Builders Society ships across Canada. In-stock orders ship on Fridays, with free standard shipping on orders CA$300+. Store pickup in Vancouver once we email you that your order is ready.";
+  "Secret Builders Society ships across Canada. In-stock orders ship on Mondays and Tuesdays, with free standard shipping on orders CA$300+. Store pickup in Vancouver once we email you that your order is ready.";
 
 export const Route = createFileRoute("/shipping-information")({
   head: () => ({
@@ -42,8 +42,8 @@ function ShippingPage() {
       <div className="mt-12 grid gap-10 md:grid-cols-2">
         <Block title="Order processing">
           <p>
-            We ship on Fridays. Orders placed by Sunday 11:59 PM (Pacific) are expected to ship the
-            coming Friday; orders placed from Monday on ship the Friday after. Statutory holidays and our supplier's holiday closures can push this back.
+            We ship on Mondays and Tuesdays. Orders placed by Sunday 11:59 PM (Pacific) are expected to
+            ship the Monday after next; orders placed from Monday on ship a week later. Statutory holidays and our supplier's holiday closures can push this back.
           </p>
         </Block>
 

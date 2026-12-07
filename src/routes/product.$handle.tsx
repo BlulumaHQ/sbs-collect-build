@@ -354,7 +354,7 @@ function ProductDetailPage() {
               ) : null}
               {product.status !== "preorder" && readyDate ? (
                 <li className="text-[15px] text-foreground">
-                  <strong>Estimated ready: {readyDate}</strong> — ships that day or ready for
+                  <strong>Estimated ready: {readyDate}</strong> — ships Mon/Tue or ready for
                   pickup.
                   <span className="block text-sm text-muted-foreground">{STORE.orderCutoff}</span>
                 </li>
