@@ -250,7 +250,7 @@ function ProductDetailPage() {
                   >
                     <img
                       src={src}
-                      alt=""
+                      alt={`${product.title} — photo ${i + 1}`}
                       aria-hidden="true"
                       loading="lazy"
                       className="h-full w-full object-contain p-1"

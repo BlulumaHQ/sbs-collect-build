@@ -49,7 +49,7 @@ export function ProductCard({
             <FramedImage
               src={hover}
               frame={product.hoverFrame}
-              alt=""
+              alt={`${product.title} — photo 2`}
               ariaHidden
               className="opacity-0 transition-opacity duration-500 ease-out group-hover:opacity-100"
             />
