@@ -20,7 +20,7 @@ export const Route = createFileRoute("/cart")({
       { property: "og:description", content: "Your Secret Builders Society cart." },
       { property: "og:url", content: "/cart" },
     ],
-    links: [{ rel: "canonical", href: "/cart" }],
+    links: [{ rel: "canonical", href: "https://secretbuilderssociety.ca/cart" }],
   }),
   component: CartPage,
 });

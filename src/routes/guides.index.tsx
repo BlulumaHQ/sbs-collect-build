@@ -18,7 +18,7 @@ export const Route = createFileRoute("/guides/")({
       { property: "og:url", content: "/guides" },
       { name: "twitter:card", content: "summary_large_image" },
     ],
-    links: [{ rel: "canonical", href: "/guides" }],
+    links: [{ rel: "canonical", href: "https://secretbuilderssociety.ca/guides" }],
   }),
   component: GuidesIndex,
 });

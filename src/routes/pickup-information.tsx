@@ -18,7 +18,7 @@ export const Route = createFileRoute("/pickup-information")({
       { name: "twitter:card", content: "summary_large_image" },
       { property: "og:url", content: "/pickup-information" },
     ],
-    links: [{ rel: "canonical", href: "/pickup-information" }],
+    links: [{ rel: "canonical", href: "https://secretbuilderssociety.ca/pickup-information" }],
   }),
   component: PickupPage,
 });

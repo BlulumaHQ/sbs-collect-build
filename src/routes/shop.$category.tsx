@@ -37,7 +37,7 @@ export const Route = createFileRoute("/shop/$category")({
         { name: "twitter:card", content: "summary_large_image" },
         { property: "og:url", content: `/shop/${params.category}` },
       ],
-      links: [{ rel: "canonical", href: `/shop/${params.category}` }],
+      links: [{ rel: "canonical", href: `https://secretbuilderssociety.ca/shop/${params.category}` }],
     };
   },
   component: CategoryPage,

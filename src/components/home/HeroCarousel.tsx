@@ -196,13 +196,13 @@ function BrandSlide({ active, first }: { active: boolean; first: boolean }) {
     <>
       <img
         src="/images/hero/shop-interior.webp"
-        alt=""
+        alt="Inside Secret Builders Society toy shop on Commercial Drive, Vancouver"
         loading={first ? "eager" : "lazy"}
         className="absolute inset-0 h-full w-full object-cover object-[60%_40%] lg:right-auto lg:w-[57.3%]"
       />
       <img
         src="/images/hero/tattoo-interior.webp"
-        alt=""
+        alt="Unity Tattoo studio sharing the space with Secret Builders Society, Vancouver"
         loading="lazy"
         className="absolute inset-y-0 right-0 hidden h-full w-[42.5%] object-cover lg:block"
       />
@@ -239,7 +239,7 @@ function HotSlide({ active, hot }: { active: boolean; hot: CommerceProduct[] }) 
     <>
       <img
         src="/images/hero/gunpla-shelf.webp"
-        alt=""
+        alt="Shelves of Gundam model kits (Gunpla) at Secret Builders Society Vancouver"
         loading="lazy"
         className="absolute inset-0 h-full w-full object-cover object-[50%_30%]"
       />

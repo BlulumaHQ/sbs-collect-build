@@ -80,7 +80,7 @@ export function guideHead(slug: GuideMeta["slug"]) {
       { property: "og:image", content: "https://secretbuilderssociety.ca/images/og-share.jpg" },
       { name: "twitter:card", content: "summary_large_image" },
     ],
-    links: [{ rel: "canonical", href: guide.path }],
+    links: [{ rel: "canonical", href: `https://secretbuilderssociety.ca${guide.path}` }],
   };
 }
 

@@ -27,7 +27,7 @@ export const Route = createFileRoute("/preorders")({
       { property: "og:description", content: DESCRIPTION },
       { property: "og:url", content: "/preorders" },
     ],
-    links: [{ rel: "canonical", href: "/preorders" }],
+    links: [{ rel: "canonical", href: "https://secretbuilderssociety.ca/preorders" }],
   }),
   component: PreordersPage,
 });

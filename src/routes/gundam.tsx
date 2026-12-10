@@ -27,7 +27,7 @@ export const Route = createFileRoute("/gundam")({
       { name: "twitter:card", content: "summary_large_image" },
     ],
     // Filtered views (?grade=, ?gseries=) share one canonical to avoid thin duplicate pages.
-    links: [{ rel: "canonical", href: "/gundam" }],
+    links: [{ rel: "canonical", href: "https://secretbuilderssociety.ca/gundam" }],
   }),
   component: GundamPage,
 });

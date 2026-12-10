@@ -22,7 +22,7 @@ export const Route = createFileRoute("/faq")({
       { name: "twitter:card", content: "summary_large_image" },
       { property: "og:url", content: "/faq" },
     ],
-    links: [{ rel: "canonical", href: "/faq" }],
+    links: [{ rel: "canonical", href: "https://secretbuilderssociety.ca/faq" }],
   }),
   component: FaqPage,
 });

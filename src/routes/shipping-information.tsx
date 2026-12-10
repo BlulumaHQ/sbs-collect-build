@@ -19,7 +19,7 @@ export const Route = createFileRoute("/shipping-information")({
       { name: "twitter:card", content: "summary_large_image" },
       { property: "og:url", content: "/shipping-information" },
     ],
-    links: [{ rel: "canonical", href: "/shipping-information" }],
+    links: [{ rel: "canonical", href: "https://secretbuilderssociety.ca/shipping-information" }],
   }),
   component: ShippingPage,
 });

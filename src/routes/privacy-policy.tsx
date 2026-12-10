@@ -21,7 +21,7 @@ export const Route = createFileRoute("/privacy-policy")({
       { name: "twitter:card", content: "summary_large_image" },
       { property: "og:url", content: "/privacy-policy" },
     ],
-    links: [{ rel: "canonical", href: "/privacy-policy" }],
+    links: [{ rel: "canonical", href: "https://secretbuilderssociety.ca/privacy-policy" }],
   }),
   component: PrivacyPage,
 });

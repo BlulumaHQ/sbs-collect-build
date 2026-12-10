@@ -133,7 +133,7 @@ export const Route = createFileRoute("/product/$handle")({
         { property: "og:image", content: product.image },
         { name: "twitter:image", content: product.image },
       ],
-      links: [{ rel: "canonical", href: `/product/${product.handle}` }],
+      links: [{ rel: "canonical", href: `https://secretbuilderssociety.ca/product/${product.handle}` }],
     };
   },
   notFoundComponent: ProductNotFound,

@@ -27,7 +27,7 @@ export const Route = createFileRoute("/shop/")({
       { name: "twitter:card", content: "summary_large_image" },
       { property: "og:url", content: "/shop" },
     ],
-    links: [{ rel: "canonical", href: "/shop" }],
+    links: [{ rel: "canonical", href: "https://secretbuilderssociety.ca/shop" }],
   }),
   component: ShopPage,
 });

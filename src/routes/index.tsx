@@ -127,7 +127,7 @@ export const Route = createFileRoute("/")({
       {
         name: "description",
         content:
-          "Collector store on Commercial Drive in Vancouver. Gundam model kits, figures, plush, blind boxes and hobby supplies. Prices in CAD, ships across Canada.",
+          "Gundam store on Commercial Drive, Vancouver: Gunpla model kits (HG, RG, MG, PG), figures and hobby supplies. Prices in CAD, ships across Canada.",
       },
       {
         property: "og:title",
@@ -140,9 +140,9 @@ export const Route = createFileRoute("/")({
       },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
-      { property: "og:url", content: "/" },
+      { property: "og:url", content: "https://secretbuilderssociety.ca/" },
     ],
-    links: [{ rel: "canonical", href: "/" }],
+    links: [{ rel: "canonical", href: "https://secretbuilderssociety.ca/" }],
   }),
   component: HomePage,
 });
@@ -330,7 +330,7 @@ function HomePage() {
               >
                 <img
                   src={entry.image}
-                  alt={`${entry.name} collection`}
+                  alt={`${entry.name} collection at Secret Builders Society Vancouver`}
                   loading="lazy"
                   className="absolute inset-0 h-full w-full object-cover transition-transform duration-500 ease-out group-hover:scale-[1.05]"
                 />

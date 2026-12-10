@@ -21,7 +21,7 @@ export const Route = createFileRoute("/terms-and-conditions")({
       { name: "twitter:card", content: "summary_large_image" },
       { property: "og:url", content: "/terms-and-conditions" },
     ],
-    links: [{ rel: "canonical", href: "/terms-and-conditions" }],
+    links: [{ rel: "canonical", href: "https://secretbuilderssociety.ca/terms-and-conditions" }],
   }),
   component: TermsPage,
 });

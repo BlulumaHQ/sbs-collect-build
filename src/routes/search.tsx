@@ -38,7 +38,7 @@ export const Route = createFileRoute("/search")({
       },
       { property: "og:url", content: "/search" },
     ],
-    links: [{ rel: "canonical", href: "/search" }],
+    links: [{ rel: "canonical", href: "https://secretbuilderssociety.ca/search" }],
   }),
   component: SearchPage,
 });
