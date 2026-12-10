@@ -1,6 +1,6 @@
 {
  "shopDomain": "2zzz0q-zy.myshopify.com",
- "generatedAt": "2026-12-10T06:53:06.943Z",
+ "generatedAt": "2026-12-10T18:06:36.514Z",
  "products": [
   {
    "id": "10455198728472",
@@ -2774,7 +2774,7 @@
    "confirmStock": null,
    "createdAt": "2026-11-20T04:22:03Z",
    "description": "High-quality, durable, and easy-to-use 4-piece tool set!\n\nContents:\n• Nippers (dedicated model for this set)\n• Metal file for gate processing\n• Sanding sticks (5 mm thick), one each of #240, #400, #600, #800, and #1000\n• Tweezers\n• Fabric storage bag\n\nCutting capability of the nipper:\nFor plastic (PS, PP, ABS, PE resin) up to 3mm dia.. Cuts clear runners.\nDo not cut metal.\n*Cutting ability is as same as existing GH-PN-125 Nipper\n\nMade in Japan \n\n- Manufacturer: GodHand\n\n- Series: No Series",
-   "status": "available",
+   "status": "sold-out",
    "price": 49.99,
    "currency": "CAD",
    "compareAtPrice": null,
@@ -155332,45 +155332,6 @@
    "hoverFrame": null
   },
   {
-   "id": "10618827505944",
-   "handle": "plamod-preorder-apx54232",
-   "title": "1/7 Scale [GENSHIN IMPACT] Genshin Nahida Physic of Purity Ver. Painted Figure w BONUSes",
-   "vendor": "APEX TOYS",
-   "category": "Figures",
-   "subcategory": null,
-   "series": "Genshin Impact",
-   "franchise": null,
-   "grade": null,
-   "gundamSeries": null,
-   "newArrival": null,
-   "featured": null,
-   "hot": null,
-   "confirmStock": null,
-   "createdAt": "2026-11-20T10:33:11Z",
-   "description": "Step into the enchanting world of Teyvat with the captivating 1/7 Scale Genshin Impact Nahida Physic of Purity Ver. Painted Figure. This exquisite collectible brings to life Sumeru's beloved Dendro Archon, Nahida, in a serene and beautifully detailed rendition by Apex Toys.\n\n- Manufacturer: APEX TOYS\n\n- Series: Genshin Impact\n\n- Expected release: 2027-11\n\n- Pre-order closes: 2026-12-13",
-   "status": "preorder",
-   "price": 468.99,
-   "currency": "CAD",
-   "compareAtPrice": null,
-   "sku": "APX54232",
-   "upc": "6971995423287",
-   "variantId": "53360737648920",
-   "image": "https://cdn.shopify.com/s/files/1/1006/2594/0760/files/dc7cb72d-46a8-4d6b-97df-1464d683c892-L.png?v=1795170794",
-   "images": [
-    "https://cdn.shopify.com/s/files/1/1006/2594/0760/files/dc7cb72d-46a8-4d6b-97df-1464d683c892-L.png?v=1795170794"
-   ],
-   "estimatedRelease": "2027-11",
-   "preorderDeadline": null,
-   "staffPick": null,
-   "frame": {
-    "m": "c",
-    "x": 50,
-    "y": 58.9,
-    "rw": 800
-   },
-   "hoverFrame": null
-  },
-  {
    "id": "10618828095768",
    "handle": "plamod-preorder-bf24035",
    "title": "『TANKHEAD』 TYPE 33 HEIKEGANI",
@@ -158559,45 +158520,6 @@
     "m": "c",
     "x": 50,
     "y": 4.11,
-    "rw": 800
-   },
-   "hoverFrame": null
-  },
-  {
-   "id": "10618842906904",
-   "handle": "plamod-preorder-apx85827",
-   "title": "1/8 Scale [Zenless Zone Zero] LIMEPIE Series - Yixuan Painted Figure",
-   "vendor": "APEX TOYS",
-   "category": "Figures",
-   "subcategory": null,
-   "series": "Zenless Zone Zero",
-   "franchise": null,
-   "grade": null,
-   "gundamSeries": null,
-   "newArrival": null,
-   "featured": null,
-   "hot": null,
-   "confirmStock": null,
-   "createdAt": "2026-11-20T10:34:32Z",
-   "description": "LIMEPIE's PVC figure depicts Yixuan from Zenless Zone Zero in her Trails of Ink outfit, including a Qingming Bird companion.\n\n- Manufacturer: APEX TOYS\n\n- Series: Zenless Zone Zero\n\n- Expected release: 2027-07\n\n- Pre-order closes: 2026-12-30",
-   "status": "preorder",
-   "price": 116.99,
-   "currency": "CAD",
-   "compareAtPrice": null,
-   "sku": "APX85827",
-   "upc": "6942630858276",
-   "variantId": "53360753508632",
-   "image": "https://cdn.shopify.com/s/files/1/1006/2594/0760/files/18723e4f-c993-4ff0-a9e8-f8c8f5463318-L.png?v=1795170874",
-   "images": [
-    "https://cdn.shopify.com/s/files/1/1006/2594/0760/files/18723e4f-c993-4ff0-a9e8-f8c8f5463318-L.png?v=1795170874"
-   ],
-   "estimatedRelease": "2027-07",
-   "preorderDeadline": null,
-   "staffPick": null,
-   "frame": {
-    "m": "c",
-    "x": 50,
-    "y": 5.48,
     "rw": 800
    },
    "hoverFrame": null
@@ -165051,7 +164973,7 @@
    "confirmStock": null,
    "createdAt": "2026-11-24T17:13:34Z",
    "description": "This is a new marker set for latest GUNPLA. We investigated and pursued latest and accurrate color of GUNDAM, also each markers can be used for various GUNPLA because these are almost basic colors such as white, blue and red.\n\nCONTENTS\n\nGM166 GUNDAM NEW WHITE\nAdvanced white marker. It has brighter color and higher foundation screening effect copared with previous one, GM11 GUNDAM WHITE.\n\nGM167 GUNDAM RED GOLD\nIt is advanced gold marker. Its color has more graceful impression than GM04 GUNDAM GOLD.\n\nGM168 GUNDAM LIGHT BLUE\nLight blue marker usable for Gundam's chest, Gouf's body and so on.\n\nGM169 GUNDAM PURPLE\nBright purple marker. You can use it for Hi-νGundam.\n\nGM170 TITAN'S BLUE\nDark blue marker for Titan's mobile suits.\n\nGM171 CHAR PINK 2\nLatest pink color for Char's mobile suits.\n\n- Manufacturer: GSI Creos\n\n- Series: No Series",
-   "status": "available",
+   "status": "sold-out",
    "price": 27.99,
    "currency": "CAD",
    "compareAtPrice": null,
@@ -168516,7 +168438,7 @@
    "confirmStock": null,
    "createdAt": "2026-11-24T17:14:59Z",
    "description": "- Manufacturer: Wave Co.\n\n- Series: No Series",
-   "status": "available",
+   "status": "sold-out",
    "price": 22.99,
    "currency": "CAD",
    "compareAtPrice": null,
