@@ -1,6 +1,6 @@
 {
  "shopDomain": "2zzz0q-zy.myshopify.com",
- "generatedAt": "2026-12-11T08:35:58.453Z",
+ "generatedAt": "2026-12-11T18:10:58.885Z",
  "products": [
   {
    "id": "10455198728472",
@@ -82954,7 +82954,7 @@
    "newArrival": null,
    "featured": null,
    "hot": null,
-   "confirmStock": null,
+   "confirmStock": true,
    "createdAt": "2026-11-20T09:43:28Z",
    "description": "\"I'll definitely come home alive... for you!!\"\n\nFrom the anime series \"Hell's Paradise: Jigokuraku\" comes a Nendoroid of Gabimaru\n\nFace plates:\n· Serious face\n· Dumbfounded face\n· Combat face\n\nOptional parts:\n· Sword\n· Effect parts\n· Other optional parts for different poses.\n\nPainted plastic non-scale articulated figure with stand included. Approximately 100mm in height.\n\n- Manufacturer: GOOD SMILE COMPANY\n\n- Series: Hell's Paradise: Jigokuraku",
    "status": "available",
@@ -185821,7 +185821,7 @@
    "confirmStock": null,
    "createdAt": "2026-12-09T00:05:16Z",
    "description": "Eureka Seven Nirvash Spec 2\n\n- Manufacturer: BANDAI HOBBY\n\n- Series: Eureka Seven",
-   "status": "available",
+   "status": "sold-out",
    "price": 36.99,
    "currency": "CAD",
    "compareAtPrice": null,
@@ -187705,7 +187705,7 @@
    "newArrival": true,
    "featured": null,
    "hot": null,
-   "confirmStock": null,
+   "confirmStock": true,
    "createdAt": "2026-12-09T00:05:58Z",
    "description": "scale：1/18\n\n- Manufacturer: JOYTOY\n\n- Series: Warhammer 40K",
    "status": "available",
