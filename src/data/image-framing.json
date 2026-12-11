@@ -41008,39 +41008,6 @@
    "y": 50,
    "rw": 1100
   },
-  "https://cdn.shopify.com/s/files/1/1006/2594/0760/files/c831a867-c44d-494c-b0aa-12eedc158b29-L.png?v=1795170715": {
-   "m": "c",
-   "x": 26.6,
-   "y": 50,
-   "rw": 1300
-  },
-  "https://cdn.shopify.com/s/files/1/1006/2594/0760/files/cadbe870-14d8-4e23-a18b-93c48e16f104.png?v=1795180470": {
-   "m": "b",
-   "bg": "#eff0f1",
-   "w": 88.41,
-   "h": 88.41,
-   "l": 8.61,
-   "t": 5.39,
-   "rw": 700
-  },
-  "https://cdn.shopify.com/s/files/1/1006/2594/0760/files/c7283cea-4132-468c-b005-157bef6707c9.png?v=1795180471": {
-   "m": "b",
-   "bg": "#f3f3f1",
-   "w": 71.12,
-   "h": 102.27,
-   "l": 15.6,
-   "t": -1.83,
-   "rw": 600
-  },
-  "https://cdn.shopify.com/s/files/1/1006/2594/0760/files/f45e89f2-9b33-4bf4-aa45-d8db823c6b9b-L.png?v=1795170717": {
-   "m": "b",
-   "bg": "#202020",
-   "w": 51.02,
-   "h": 90.53,
-   "l": 24.49,
-   "t": 4.94,
-   "rw": 400
-  },
   "https://cdn.shopify.com/s/files/1/1006/2594/0760/files/00ee452a-40bd-4622-9568-5ee4ecafb918.png?v=1795180471": {
    "m": "c",
    "x": 50,
@@ -49602,6 +49569,42 @@
    "l": 20.49,
    "t": 7,
    "rw": 500
+  },
+  "https://cdn.shopify.com/s/files/1/1006/2594/0760/files/119ac502-fefe-4cf7-8fcf-90ca9ba4ae48-L.png?v=1796978092": {
+   "m": "c",
+   "x": 50,
+   "y": 6.85,
+   "rw": 800
+  },
+  "https://cdn.shopify.com/s/files/1/1006/2594/0760/files/4d14503d-72f0-4437-b201-4de1d6410898-L.png?v=1796978094": {
+   "m": "c",
+   "x": 50,
+   "y": 50,
+   "rw": 800
+  },
+  "https://cdn.shopify.com/s/files/1/1006/2594/0760/files/de01cc6b-f2da-4b75-a70c-f2e79502d2fd-L_ea7c74e7-2645-4f3b-aaba-8617446ad913.png?v=1796978095": {
+   "m": "c",
+   "x": 50,
+   "y": 50,
+   "rw": 800
+  },
+  "https://cdn.shopify.com/s/files/1/1006/2594/0760/files/2e9f00c2-a0ec-463d-9669-f72b4ddfd790-L.png?v=1796978097": {
+   "m": "b",
+   "bg": "#e44a5c",
+   "w": 86.79,
+   "h": 86.79,
+   "l": 7,
+   "t": 7,
+   "rw": 700
+  },
+  "https://cdn.shopify.com/s/files/1/1006/2594/0760/files/db1178a4-3b54-47cb-ad3e-7d8c7594c67a-L_bef881e1-5fc3-474a-8cca-449bb7074c52.png?v=1796978099": {
+   "m": "b",
+   "bg": "#fc7ab3",
+   "w": 86,
+   "h": 86,
+   "l": 7,
+   "t": 7,
+   "rw": 700
   }
  }
 }
