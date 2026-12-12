@@ -1,6 +1,6 @@
 {
  "shopDomain": "2zzz0q-zy.myshopify.com",
- "generatedAt": "2026-12-12T00:05:33.555Z",
+ "generatedAt": "2026-12-12T00:25:58.900Z",
  "products": [
   {
    "id": "10455198728472",
@@ -197161,6 +197161,45 @@
     "m": "c",
     "x": 50,
     "y": 1.54,
+    "rw": 800
+   },
+   "hoverFrame": null
+  },
+  {
+   "id": "10685684318488",
+   "handle": "plamod-52t01653",
+   "title": "QueSera Series-iRobocat — Sealed Case of 6 (原箱 6 入)",
+   "vendor": "52TOYS",
+   "category": "Blind Boxes",
+   "subcategory": null,
+   "series": "QUE SERA\n  Series",
+   "franchise": null,
+   "grade": null,
+   "gundamSeries": null,
+   "newArrival": true,
+   "featured": null,
+   "hot": null,
+   "confirmStock": null,
+   "createdAt": "2026-12-12T00:21:13Z",
+   "description": "Sealed case of 6 / 原箱 6 入\nEach box contains the whole set.\n每一箱都包含整套。\n\n- Manufacturer: 52TOYS\n\n- Series: QUE SERA\n  Series",
+   "status": "available",
+   "price": 75.99,
+   "currency": "CAD",
+   "compareAtPrice": null,
+   "sku": "52T01653",
+   "upc": "6958985016537",
+   "variantId": "53718436086040",
+   "image": "https://cdn.shopify.com/s/files/1/1006/2594/0760/files/a2bdea53-8c08-4550-a99f-f1a8c04033da-L.png?v=1797034875",
+   "images": [
+    "https://cdn.shopify.com/s/files/1/1006/2594/0760/files/a2bdea53-8c08-4550-a99f-f1a8c04033da-L.png?v=1797034875"
+   ],
+   "estimatedRelease": null,
+   "preorderDeadline": null,
+   "staffPick": null,
+   "frame": {
+    "m": "c",
+    "x": 50,
+    "y": 50,
     "rw": 800
    },
    "hoverFrame": null
