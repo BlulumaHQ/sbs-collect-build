@@ -1,6 +1,6 @@
 {
  "shopDomain": "2zzz0q-zy.myshopify.com",
- "generatedAt": "2026-12-13T06:55:55.879Z",
+ "generatedAt": "2026-12-13T18:11:56.289Z",
  "products": [
   {
    "id": "10455198728472",
@@ -92818,7 +92818,7 @@
    "newArrival": null,
    "featured": null,
    "hot": null,
-   "confirmStock": null,
+   "confirmStock": true,
    "createdAt": "2026-11-20T09:47:26Z",
    "description": "PVC&ABS / painted figure / non-scale / body and stand / approx. 180mm in height\n- Manufacturer: Medicos Entertainment\n\n- Series: JoJo's Bizarre Adventure",
    "status": "available",
