@@ -1,6 +1,6 @@
 {
  "shopDomain": "2zzz0q-zy.myshopify.com",
- "generatedAt": "2026-12-12T18:05:29.276Z",
+ "generatedAt": "2026-12-13T06:55:55.879Z",
  "products": [
   {
    "id": "10455198728472",
@@ -197104,7 +197104,7 @@
    "confirmStock": null,
    "createdAt": "2026-12-12T00:03:59Z",
    "description": "Introducing the Pokémon of the Paldea region in alphabetical order! Includes color illustrations, names, descriptions, data such as type, ability, height, weight, moves learned, and evolutions. Also packed with detailed information on legendary and paradox Pokémon.\n\n- Manufacturer: Shogakukan\n\n- Series: Pokémon",
-   "status": "available",
+   "status": "sold-out",
    "price": 21.99,
    "currency": "CAD",
    "compareAtPrice": null,
