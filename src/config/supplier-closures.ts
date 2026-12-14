@@ -1,7 +1,7 @@
 /**
  * Days our supplier (Plamod) is closed, on top of its usual Saturday/Sunday closure.
- * The shop orders from Plamod on Monday and collects by Friday, then hands orders over the next
- * Monday/Tuesday, so a closure on that Monday or Friday pushes the ready date back a week.
+ * The shop collects from Plamod every business day; closure days are skipped when counting the
+ * business days to the ship / pickup date (see src/lib/ready-date.ts).
  *
  * Dates are Vancouver calendar days, "YYYY-MM-DD", both ends included.
  * Delete past entries on the next change.

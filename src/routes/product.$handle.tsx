@@ -19,7 +19,7 @@ import { ProductStatusBadge } from "@/components/commerce/ProductStatusBadge";
 import { ProductCard } from "@/components/commerce/ProductCard";
 import { RecentlyViewed } from "@/components/commerce/RecentlyViewed";
 import { STORE } from "@/config/store";
-import { useEstimatedReadyDate } from "@/lib/ready-date";
+import { useEstimatedDates } from "@/lib/ready-date";
 import { JsonLd } from "@/components/JsonLd";
 import { DeadlineNotice } from "@/components/commerce/DeadlineNotice";
 import { TrustLine } from "@/components/commerce/TrustLine";
@@ -156,7 +156,7 @@ function ProductDetailPage() {
   const { product, related } = Route.useLoaderData();
   const { addItem } = useCart();
   const purchasable = canBuy(product);
-  const readyDate = useEstimatedReadyDate();
+  const dates = useEstimatedDates();
   const badge = getBadge(product);
   const off = discountPercent(product);
   const [active, setActive] = useState(0);
@@ -352,10 +352,9 @@ function ProductDetailPage() {
                   Limited supplier stock — we&apos;ll confirm your order within 1 business day.
                 </li>
               ) : null}
-              {product.status !== "preorder" && readyDate ? (
+              {product.status !== "preorder" && dates ? (
                 <li className="text-[15px] text-foreground">
-                  <strong>Estimated ready: {readyDate}</strong> — ships Mon/Tue or ready for
-                  pickup.
+                  <strong>Ships by {dates.ship}</strong> · Pickup from {dates.pickup}
                   <span className="block text-sm text-muted-foreground">{STORE.orderCutoff}</span>
                 </li>
               ) : null}

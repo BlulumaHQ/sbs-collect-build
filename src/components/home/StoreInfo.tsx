@@ -49,7 +49,11 @@ export function StoreInfo() {
                 <br />
                 10:00 AM – 6:00 PM
                 <br />
-                Wed–Sun Closed
+                Fri–Sat
+                <br />
+                12:00 – 5:00 PM
+                <br />
+                Wed, Thu, Sun Closed
               </dd>
             </div>
           </dl>

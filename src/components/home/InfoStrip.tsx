@@ -23,7 +23,9 @@ export function InfoStrip() {
             <p className="mt-1.5 text-[15px] leading-relaxed text-muted-foreground">
               Mon–Tue 10 AM–6 PM
               <br />
-              Wed–Sun Closed
+              Fri–Sat 12–5 PM
+              <br />
+              Wed, Thu, Sun Closed
             </p>
           </div>
 

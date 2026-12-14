@@ -8,12 +8,12 @@ import { CartAddOns } from "@/components/commerce/CartAddOns";
 import { DeadlineNotice } from "@/components/commerce/DeadlineNotice";
 import { TrustLine } from "@/components/commerce/TrustLine";
 import { useDialog } from "@/lib/use-dialog";
-import { useEstimatedReadyDate } from "@/lib/ready-date";
+import { useEstimatedDates } from "@/lib/ready-date";
 
 export function CartDrawer() {
   const { items, subtotal, currency, drawerOpen, closeDrawer, setQuantity, removeItem } = useCart();
   const checkoutUrl = getCheckoutUrl(items);
-  const readyDate = useEstimatedReadyDate();
+  const dates = useEstimatedDates();
   const dialogRef = useDialog<HTMLDivElement>(drawerOpen, closeDrawer);
   const count = items.reduce((n, i) => n + i.quantity, 0);
 
@@ -135,10 +135,10 @@ export function CartDrawer() {
             View cart
           </Link>
           <p className="mt-3 text-xs leading-relaxed text-muted-foreground">
-            {readyDate ? (
+            {dates ? (
               <>
                 <strong className="text-foreground">
-                  In-stock items estimated ready {readyDate}.
+                  In-stock items ship by {dates.ship} or are ready for pickup from {dates.pickup}.
                 </strong>{" "}
               </>
             ) : null}

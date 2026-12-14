@@ -42,7 +42,7 @@ const FAQS = [
   },
   {
     q: "Do you ship?",
-    a: "Yes, we ship across Canada. We ship on Mondays and Tuesdays: orders placed by Sunday 11:59 PM (Pacific) ship the Monday after next; orders from Monday on ship a week later. Orders of CA$300 or more get free standard shipping. Shipping costs and options are shown at checkout.",
+    a: "Yes, we ship across Canada. In-stock orders ship within 3 business days (Monday to Friday). Orders of CA$300 or more get free standard shipping. Shipping costs and options are shown at checkout.",
   },
   {
     q: "How does store pickup work?",
@@ -50,7 +50,7 @@ const FAQS = [
   },
   {
     q: "Can I visit the store?",
-    a: `Yes. Secret Builders Society is at ${STORE.addressLine}, ${STORE.city}, ${STORE.region}, inside Unity Tattoo. ${STORE.walkIn} Closed Wednesday through Sunday.`,
+    a: `Yes. Secret Builders Society is at ${STORE.addressLine}, ${STORE.city}, ${STORE.region}, inside Unity Tattoo. ${STORE.walkIn} Friday and Saturday, 12 – 5 PM, are for order pickup. Closed Wednesday, Thursday and Sunday.`,
   },
   {
     q: "How can I contact the store?",
