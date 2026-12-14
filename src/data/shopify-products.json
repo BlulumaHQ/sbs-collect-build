@@ -1,6 +1,6 @@
 {
  "shopDomain": "2zzz0q-zy.myshopify.com",
- "generatedAt": "2026-12-14T07:10:59.959Z",
+ "generatedAt": "2026-12-14T18:05:57.317Z",
  "products": [
   {
    "id": "10455198728472",
@@ -43773,7 +43773,7 @@
    "newArrival": null,
    "featured": null,
    "hot": null,
-   "confirmStock": null,
+   "confirmStock": true,
    "createdAt": "2026-11-20T09:22:24Z",
    "description": "Experience the cutting edge of cinematic aviation with the 1/72 Scale Darkstar Plastic Model Kit from Top Gun: Maverick. This highly detailed kit brings to life the fictional U.S. Navy hypersonic manned experimental aircraft, known for its sleek, functional, and elegant design.\nCapture the awe-inspiring presence of the Darkstar, a marvel of engineering from the blockbuster film. This model accurately portrays the aircraft's unique dual-engine system, featuring both turbojet and scramjet propulsion.\nKey Features:\n- Recreates the movable splitter mechanism for switching between engine types\n- Allows for display in both landing and takeoff configurations\n- Features an opening and closing canopy for enhanced realism\nSpecifications:\n- Scale: 1/72\n- Completed Length: Approximately 29cm\n- Material: PS (Polystyrene)\nWhat's Included:\n- Unassembled plastic model kit of the Darkstar\nPlease note: This is a plastic model kit requiring assembly. Glue, paint, and finishing supplies are sold separately.\n\n- Manufacturer: BellFine\n\n- Series: Top Gun: Maverick",
    "status": "available",
@@ -48298,10 +48298,10 @@
    "newArrival": null,
    "featured": null,
    "hot": null,
-   "confirmStock": true,
+   "confirmStock": null,
    "createdAt": "2026-11-20T09:26:34Z",
    "description": "From KINGDOM HEARTS it’s KING MICKEY as a cute and cuddly plush!\r\nWearing his Organization XIII disguise, this plush features a hood that can be pulled back, with working zippers, metal cloak clasp and metal aglets!\r\n\r\n\r\nProduct Size:  Approx. W 6.14” x D 5.11” x H 12.99”\r\n\n- Manufacturer: SQUARE ENIX\n\n- Series: Kingdom Hearts",
-   "status": "available",
+   "status": "sold-out",
    "price": 100.99,
    "currency": "CAD",
    "compareAtPrice": null,
@@ -149972,7 +149972,7 @@
    "confirmStock": null,
    "createdAt": "2026-11-20T10:24:28Z",
    "description": "Premium quality prize figure from \"Frieren: Beyond Journey's End\" featuring the character Frieren. This reissued figure showcases intricate detailing and vibrant colors, capturing the essence of the beloved mage.\nIdeal for collectors and fans, it offers an excellent addition to any anime figure display.\n\n- Manufacturer: TAITO\n\n- Series: Frieren: Beyond Journey's End",
-   "status": "available",
+   "status": "sold-out",
    "price": 36.99,
    "currency": "CAD",
    "compareAtPrice": null,
