@@ -1,6 +1,6 @@
 {
  "shopDomain": "2zzz0q-zy.myshopify.com",
- "generatedAt": "2026-12-14T18:05:57.317Z",
+ "generatedAt": "2026-12-14T20:56:00.963Z",
  "products": [
   {
    "id": "10455198728472",
@@ -1936,7 +1936,7 @@
    "confirmStock": null,
    "createdAt": "2026-11-14T23:13:00Z",
    "description": "This product includes a 1/2,700,000 scale Death Star II and a 1/14,500 scale Star Destroyer model.",
-   "status": "available",
+   "status": "sold-out",
    "price": 27.99,
    "currency": "CAD",
    "compareAtPrice": 32.99,
