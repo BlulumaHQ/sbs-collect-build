@@ -5,7 +5,7 @@ import { CATEGORY_ARTWORK } from "@/commerce/artwork";
 import { SBSBuildRail } from "@/components/SBSBuildRail";
 import { ProductGrid } from "@/components/commerce/ProductGrid";
 import { RecentlyViewed } from "@/components/commerce/RecentlyViewed";
-import { HeroCarousel } from "@/components/home/HeroCarousel";
+import { HomeHero } from "@/components/home/HomeHero";
 import { InfoStrip } from "@/components/home/InfoStrip";
 import { PopularBrands } from "@/components/home/PopularBrands";
 import { StoreInfo } from "@/components/home/StoreInfo";
@@ -148,7 +148,7 @@ export const Route = createFileRoute("/")({
 });
 
 function HomePage() {
-  const { hot, assemble, featured, newArrivals, preorders, onSale, total } = Route.useLoaderData();
+  const { featured, newArrivals, preorders, onSale, total } = Route.useLoaderData();
   // Thin categories (e.g. a handful of apparel items) stay in the menu but not on the home grid.
   const categories = useVisibleCategories().filter((c) => c.count >= 10);
   const newCount = useSiteSummary().newArrivals;
@@ -159,7 +159,7 @@ function HomePage() {
 
   return (
     <>
-      <HeroCarousel hot={hot} assemble={assemble} />
+      <HomeHero />
       <InfoStrip />
 
       {/* 03 — SHOP BY CATEGORY */}
