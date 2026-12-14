@@ -121,9 +121,9 @@ function AboutPage() {
                 <dd className="mt-2 text-[15px] leading-relaxed">
                   Mon–Tue 10:00 AM – 6:00 PM
                   <br />
-                  Fri–Sat 12:00 – 5:00 PM
+                  Fri–Sun 12:00 – 5:00 PM
                   <br />
-                  Wed, Thu, Sun Closed
+                  Wed – Thu Closed
                 </dd>
               </div>
             </dl>

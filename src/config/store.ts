@@ -23,19 +23,19 @@ export const STORE = {
   mapsQuery: "1395 Commercial Drive, Vancouver, BC",
   hours: [
     { day: "Mon – Tue", time: "10 AM – 6 PM" },
-    { day: "Fri – Sat", time: "12 – 5 PM" },
-    { day: "Wed, Thu, Sun", time: "Closed" },
+    { day: "Fri – Sun", time: "12 – 5 PM" },
+    { day: "Wed – Thu", time: "Closed" },
   ],
   /** One wording for pickup timing everywhere (FAQ, pickup page, product page, cart). */
   pickupLeadTime:
-    "In-stock pickup orders are usually ready in 2–3 business days. Pickup hours: Mon – Tue 10 AM – 6 PM and Fri – Sat 12 – 5 PM (closed Wed, Thu and Sun). Please wait for our email saying your order is ready before coming in — no same-day pickup.",
+    "In-stock pickup orders are usually ready in 1–3 business days. Pickup hours: Mon – Tue 10 AM – 6 PM and Fri – Sun 12 – 5 PM (closed Wed and Thu). Please wait for our email saying your order is ready before coming in — no same-day pickup.",
   /** One wording for the ship/ready rule in short spots (product page, cart). */
-  orderCutoff: "In-stock orders ship within 3 business days (Mon – Fri). Pickup orders are usually ready in 2–3 business days — we'll email you when it's ready.",
+  orderCutoff: "In-stock orders ship in 1–3 business days (Mon – Fri). Pickup orders are usually ready in 1–3 business days — we'll email you when it's ready.",
   /** Holidays or supplier delays: push every estimated ship/pickup date back this many weeks. */
   fulfilmentDelayWeeks: 0,
   /** One wording for walk-in visits everywhere. */
   walkIn:
-    "Walk-ins are welcome Monday and Tuesday, 10 AM – 6 PM, to browse our in-store shelves. Friday and Saturday, 12 – 5 PM, are for picking up online orders. We keep a small curated selection in store — most of the online catalogue is ordered in for you.",
+    "Walk-ins are welcome Monday and Tuesday, 10 AM – 6 PM, to browse our in-store shelves. Friday to Sunday, 12 – 5 PM, are for picking up online orders. We keep a small curated selection in store — most of the online catalogue is ordered in for you.",
   /** The shop's social accounts (no TikTok or X yet). */
   social: [
     { label: "Instagram", handle: "@secretbuilderssociety", href: "https://www.instagram.com/secretbuilderssociety/" },

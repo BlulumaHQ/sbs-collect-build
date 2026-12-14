@@ -8,15 +8,15 @@ import { SUPPLIER_CLOSURES, type SupplierClosure } from "@/config/supplier-closu
  * - Shipping: packed and sent Mon–Fri (the supplier's warehouse days) — the site promises
  *   "ships within SHIP_BUSINESS_DAYS business days".
  * - Pickup: ready PICKUP_BUSINESS_DAYS business days later, on the next pickup day
- *   (Mon–Tue 10–6 with the owner, Fri–Sat 12–5 held by Unity Tattoo staff; Wed/Thu/Sun closed).
+ *   (Mon–Tue 10–6 with the owner, Fri–Sun 12–5 held by Unity Tattoo staff; Wed/Thu closed).
  * Business days skip weekends and supplier closures. These are conservative promises — anything
  * earlier is a bonus the shop tells customers about itself.
  */
 const TZ = "America/Vancouver";
 export const SHIP_BUSINESS_DAYS = 3;
 export const PICKUP_BUSINESS_DAYS = 3;
-/** 0 = Sun … 6 = Sat */
-const PICKUP_WEEKDAYS = [1, 2, 5, 6];
+/** 0 = Sun … 6 = Sat — Mon, Tue, Fri, Sat, Sun */
+const PICKUP_WEEKDAYS = [0, 1, 2, 5, 6];
 
 function vancouverToday(now: Date): { y: number; m: number; d: number } {
   const parts = new Intl.DateTimeFormat("en-CA", {

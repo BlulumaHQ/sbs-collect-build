@@ -21,7 +21,7 @@ export const Route = createFileRoute("/contact")({
       {
         name: "description",
         content:
-          "Visit Secret Builders Society at 1395 Commercial Drive, Vancouver, BC. Open Monday–Tuesday 10 AM–6 PM and Friday–Saturday 12–5 PM. Call 778-928-6412.",
+          "Visit Secret Builders Society at 1395 Commercial Drive, Vancouver, BC. Open Monday–Tuesday 10 AM–6 PM and Friday–Sunday 12–5 PM. Call 778-928-6412.",
       },
       { property: "og:title", content: "Contact & Store Info | Secret Builders Society" },
       {

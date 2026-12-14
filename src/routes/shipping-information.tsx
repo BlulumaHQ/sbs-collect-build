@@ -6,7 +6,7 @@ import { STORE } from "@/config/store";
 
 const TITLE = "Shipping & Pickup Policy | Secret Builders Society";
 const DESCRIPTION =
-  "Secret Builders Society ships across Canada. In-stock orders ship within 3 business days, with free standard shipping on orders CA$300+. Store pickup in Vancouver once we email you that your order is ready.";
+  "Secret Builders Society ships across Canada. In-stock orders ship in 1–3 business days, with free standard shipping on orders CA$300+. Store pickup in Vancouver once we email you that your order is ready.";
 
 export const Route = createFileRoute("/shipping-information")({
   head: () => ({
@@ -42,7 +42,7 @@ function ShippingPage() {
       <div className="mt-12 grid gap-10 md:grid-cols-2">
         <Block title="Order processing">
           <p>
-            We collect stock from our supplier every business day, so in-stock orders ship within 3
+            We collect stock from our supplier every business day, so in-stock orders ship in 1–3
             business days (Monday to Friday). You'll get a tracking email as soon as it ships.
             Statutory holidays and our supplier's holiday closures can push this back.
           </p>
@@ -91,8 +91,8 @@ function ShippingPage() {
           <p>
             Choose “Pickup” at checkout to collect your order free at {STORE.addressLine},{" "}
             {STORE.city}. Most items aren’t kept in store, so please wait for our “Ready for pickup”
-            email before you visit — usually 2–3 business days. Pickup is Mon – Tue 10 AM – 6 PM or
-            Fri – Sat 12 – 5 PM.
+            email before you visit — usually 1–3 business days. Pickup is Mon – Tue 10 AM – 6 PM or
+            Fri – Sun 12 – 5 PM.
           </p>
           <Link
             to="/pickup-information"

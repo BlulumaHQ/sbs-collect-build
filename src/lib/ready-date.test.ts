@@ -7,13 +7,13 @@ const at = (local: string) => new Date(vancouverToEpoch(local));
 const ship = (local: string) => estimatedShipDate(at(local)).toISOString().slice(0, 10);
 const pickup = (local: string) => estimatedPickupDate(at(local)).toISOString().slice(0, 10);
 
-test("ships within 3 business days", () => {
+test("ships in 1–3 business days", () => {
   assert.equal(ship("2027-01-11 10:00"), "2027-01-14"); // Mon → Thu
   assert.equal(ship("2027-01-15 10:00"), "2027-01-20"); // Fri → Wed
   assert.equal(ship("2027-01-16 10:00"), "2027-01-20"); // Sat → Wed
 });
 
-test("pickup lands on the next pickup day (Mon, Tue, Fri, Sat)", () => {
+test("pickup lands on the next pickup day (Mon, Tue, Fri, Sat, Sun)", () => {
   assert.equal(pickup("2027-01-11 10:00"), "2027-01-15"); // Mon → Thu → Fri
   assert.equal(pickup("2027-01-13 10:00"), "2027-01-18"); // Wed → Mon
   assert.equal(pickup("2027-01-14 10:00"), "2027-01-19"); // Thu → Tue
