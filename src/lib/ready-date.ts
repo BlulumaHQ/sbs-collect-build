@@ -8,7 +8,7 @@ import { SUPPLIER_CLOSURES, type SupplierClosure } from "@/config/supplier-closu
  * - Shipping: packed and sent Mon–Fri (the supplier's warehouse days) — the site promises
  *   "ships within SHIP_BUSINESS_DAYS business days".
  * - Pickup: ready PICKUP_BUSINESS_DAYS business days later, on the next pickup day
- *   (Mon–Tue 10–6 with the owner, Fri–Sun 12–5 held by Unity Tattoo staff; Wed/Thu closed).
+ *   (Mon–Tue 10–6, Fri–Sun 12–5; Wed/Thu closed).
  * Business days skip weekends and supplier closures. These are conservative promises — anything
  * earlier is a bonus the shop tells customers about itself.
  */

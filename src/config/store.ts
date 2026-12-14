@@ -35,7 +35,7 @@ export const STORE = {
   fulfilmentDelayWeeks: 0,
   /** One wording for walk-in visits everywhere. */
   walkIn:
-    "Walk-ins are welcome Monday and Tuesday, 10 AM – 6 PM, to browse our in-store shelves. Friday to Sunday, 12 – 5 PM, are for picking up online orders. We keep a small curated selection in store — most of the online catalogue is ordered in for you.",
+    "Walk-ins are welcome during store hours — Monday and Tuesday 10 AM – 6 PM, Friday to Sunday 12 – 5 PM — to browse our in-store shelves or pick up your order. We keep a small curated selection in store — most of the online catalogue is ordered in for you.",
   /** The shop's social accounts (no TikTok or X yet). */
   social: [
     { label: "Instagram", handle: "@secretbuilderssociety", href: "https://www.instagram.com/secretbuilderssociety/" },

@@ -50,7 +50,7 @@ const FAQS = [
   },
   {
     q: "Can I visit the store?",
-    a: `Yes. Secret Builders Society is at ${STORE.addressLine}, ${STORE.city}, ${STORE.region}, inside Unity Tattoo. ${STORE.walkIn} Friday to Sunday, 12 – 5 PM, are for order pickup. Closed Wednesday and Thursday.`,
+    a: `Yes. Secret Builders Society is at ${STORE.addressLine}, ${STORE.city}, ${STORE.region}, inside Unity Tattoo. ${STORE.walkIn} Closed Wednesday and Thursday.`,
   },
   {
     q: "How can I contact the store?",
