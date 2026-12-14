@@ -1,6 +1,6 @@
 {
  "shopDomain": "2zzz0q-zy.myshopify.com",
- "generatedAt": "2026-12-14T20:56:00.963Z",
+ "generatedAt": "2026-12-14T23:20:33.664Z",
  "products": [
   {
    "id": "10455198728472",
@@ -5752,8 +5752,9 @@
    "sku": "5068705",
    "upc": "4573102687050",
    "variantId": "53357732856088",
-   "image": "https://cdn.shopify.com/s/files/1/1006/2594/0760/files/9EBD0CB4-A3B2-11EF-A2FA-C56314B05B73.png?v=1795180183",
+   "image": "https://cdn.shopify.com/s/files/1/1006/2594/0760/files/1000054881.jpg?v=1797290308",
    "images": [
+    "https://cdn.shopify.com/s/files/1/1006/2594/0760/files/1000054881.jpg?v=1797290308",
     "https://cdn.shopify.com/s/files/1/1006/2594/0760/files/9EBD0CB4-A3B2-11EF-A2FA-C56314B05B73.png?v=1795180183",
     "https://cdn.shopify.com/s/files/1/1006/2594/0760/files/A052A4A8-A3B2-11EF-AE10-C26314B05B73.png?v=1795180184"
    ],
@@ -5765,17 +5766,17 @@
     "bg": "#000000",
     "w": 86.79,
     "h": 86.79,
-    "l": 16.27,
+    "l": 16.67,
     "t": 6.21,
     "rw": 700
    },
    "hoverFrame": {
     "m": "b",
     "bg": "#000000",
-    "w": 87.59,
-    "h": 87.59,
-    "l": 8,
-    "t": 6.2,
+    "w": 86.79,
+    "h": 86.79,
+    "l": 16.27,
+    "t": 6.21,
     "rw": 700
    }
   },
