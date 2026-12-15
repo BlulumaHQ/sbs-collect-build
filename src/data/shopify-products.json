@@ -1,6 +1,6 @@
 {
  "shopDomain": "2zzz0q-zy.myshopify.com",
- "generatedAt": "2026-12-15T16:49:09.830Z",
+ "generatedAt": "2026-12-15T17:52:57.602Z",
  "products": [
   {
    "id": "10455198728472",
@@ -1385,7 +1385,7 @@
    "confirmStock": null,
    "createdAt": "2026-10-10T20:46:58Z",
    "description": "The Pokémon Model Kit Quick!! 02 MEW is an easy, tool-free build featuring 18 parts and a vibrant, poseable Mew design, perfect for fans of all ages.",
-   "status": "available",
+   "status": "sold-out",
    "price": 14.99,
    "currency": "CAD",
    "compareAtPrice": 16.99,
