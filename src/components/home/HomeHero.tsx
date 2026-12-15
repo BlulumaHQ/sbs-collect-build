@@ -8,10 +8,13 @@ import { HeroStage, type HeroSlide } from "@/components/hero-stage";
  * Home hero — Hero工廠 H07 Collage Stack.
  * Slide 1 is designed (fanned stack of real shop photos that tilts in 3D with the cursor);
  * slides 2–5 are real photos, each with its own copy, reveal and text entrance.
- * Header sits above the hero (≈194px desktop, ≈168px mobile incl. top bar + search row).
+ * Header sits above the hero. Its height changes (196px desktop / 184px phone, +36px while a holiday
+ * deadline bar shows), so HomeHero writes the real height to --sbs-hdr and the sizes use it.
+ * Sizes (Hero工廠 round 2): phone max(440, min(560, 100svh − header − 120)), tablet portrait
+ * min(70svh, 640), laptop/desktop min(80svh, 750, 100svh − header − 64) but never below 460.
  */
 const HERO_H =
-  "h-[max(460px,min(560px,calc(100svh-288px)))] md:h-[min(70svh,640px)] lg:h-[max(480px,min(80svh,750px,calc(100svh-194px)))]";
+  "h-[max(440px,min(560px,calc(100svh_-_var(--sbs-hdr,184px)_-_120px)))] md:h-[min(70svh,640px)] lg:h-[max(460px,min(80svh,750px,calc(100svh_-_var(--sbs-hdr,196px)_-_64px)))]";
 
 type To =
   | "/gundam"
@@ -22,14 +25,23 @@ type To =
   | "/shipping-information"
   | "/guides/gunpla-grades-explained";
 
-function Cta({ to, label, variant }: { to: To; label: string; variant: "red" | "white" | "ghost" }) {
+function Cta({
+  to,
+  label,
+  variant,
+}: {
+  to: To;
+  label: string;
+  variant: "red" | "white" | "ghost";
+}) {
   const style =
     variant === "red"
       ? "bg-sbs-red text-white hover:bg-sbs-red-deep"
       : variant === "white"
         ? "bg-white text-charcoal hover:bg-sbs-red hover:text-white"
         : "border border-white/60 text-white hover:bg-white hover:text-charcoal";
-  const search = to === "/shop" || to === "/gundam" || to === "/preorders" ? { sort: "featured" } : undefined;
+  const search =
+    to === "/shop" || to === "/gundam" || to === "/preorders" ? { sort: "featured" } : undefined;
   return (
     <Link
       to={to}
@@ -60,20 +72,32 @@ function Copy({
   return (
     <div className="relative h-full">
       {/* extra tint on small screens where the copy sits over the whole photo */}
-      {!main && <div aria-hidden className="pointer-events-none absolute inset-0 bg-black/35 lg:hidden" />}
+      {!main && (
+        <div aria-hidden className="pointer-events-none absolute inset-0 bg-black/35 lg:hidden" />
+      )}
       <div className="container-sbs relative flex h-full items-center pb-16 lg:pb-10">
-        <div className="flex w-full items-center justify-between gap-10">
+        <div className="flex h-full w-full items-center justify-between gap-10">
           <div className="flex max-w-[620px] flex-col gap-4 lg:gap-6">
-            <p data-hero-in className="micro self-start border border-white/45 px-3.5 py-2 text-white">
+            <p
+              data-hero-in
+              className="micro self-start border border-white/45 px-3.5 py-2 text-white"
+            >
               {eyebrow}
             </p>
             <H
               data-hero-title
-              className="font-display text-[40px] font-bold uppercase leading-[0.94] tracking-[-0.02em] text-white sm:text-6xl lg:text-[80px]"
+              className="font-display text-[40px] font-bold uppercase leading-[0.94] tracking-[-0.02em] text-white max-md:[@media(max-height:700px)]:text-[34px] sm:text-6xl lg:text-[clamp(44px,min(5.6vw,8.5svh),80px)]"
             >
               {title}
             </H>
-            <p data-hero-in className="max-w-[520px] text-base leading-relaxed text-white/85 lg:text-xl">
+            <p
+              data-hero-in
+              className={`max-w-[520px] text-base leading-relaxed text-white/85 lg:text-xl ${
+                main
+                  ? "max-md:[@media(max-height:700px)]:hidden lg:[@media(max-height:940px)]:hidden"
+                  : "lg:[@media(max-height:760px)]:hidden"
+              }`}
+            >
               {body}
             </p>
             <div data-hero-in className="flex flex-wrap gap-3 pt-1">
@@ -89,20 +113,47 @@ function Copy({
 
 /* ---------- H07 collage: real photos fanned in a stack, tilting with the cursor ---------- */
 const STACK = [
-  { src: "/images/hero/hero-zoids.webp", alt: "", cls: "left-[2%] top-[14%] w-[52%] aspect-[16/10] -rotate-[9deg]", z: 10 },
-  { src: "/images/store/sbs-shop-interior-wide.webp", alt: "", cls: "right-[0%] top-[4%] w-[54%] aspect-[16/10] rotate-[7deg]", z: 20 },
-  { src: "/images/hero/levi.webp", alt: "", cls: "left-[8%] bottom-[6%] w-[38%] aspect-[4/5] -rotate-[4deg] bg-[#ece7e6]", z: 30 },
-  { src: "/images/hero/hero-gundam.webp", alt: "", cls: "left-[30%] top-[24%] w-[48%] aspect-[4/3] rotate-[2deg]", z: 40 },
-  { src: "/images/hero/godzilla.webp", alt: "", cls: "right-[3%] bottom-[4%] w-[30%] aspect-square rotate-[10deg] bg-white", z: 50 },
+  {
+    src: "/images/hero/hero-zoids.webp",
+    alt: "",
+    cls: "left-[2%] top-[14%] w-[52%] aspect-[16/10] -rotate-[9deg]",
+    z: 10,
+  },
+  {
+    src: "/images/store/sbs-shop-interior-wide.webp",
+    alt: "",
+    cls: "right-[0%] top-[4%] w-[54%] aspect-[16/10] rotate-[7deg]",
+    z: 20,
+  },
+  {
+    src: "/images/hero/levi.webp",
+    alt: "",
+    cls: "left-[8%] bottom-[6%] w-[38%] aspect-[4/5] -rotate-[4deg] bg-[#ece7e6]",
+    z: 30,
+  },
+  {
+    src: "/images/hero/hero-gundam.webp",
+    alt: "",
+    cls: "left-[30%] top-[24%] w-[48%] aspect-[4/3] rotate-[2deg]",
+    z: 40,
+  },
+  {
+    src: "/images/hero/godzilla.webp",
+    alt: "",
+    cls: "right-[3%] bottom-[4%] w-[30%] aspect-square rotate-[10deg] bg-white",
+    z: 50,
+  },
 ];
 
 function CollageStack() {
   const wrap = useRef<HTMLDivElement>(null);
   const plane = useRef<HTMLDivElement>(null);
   useEffect(() => {
-    const w = wrap.current, p = plane.current;
+    const w = wrap.current,
+      p = plane.current;
     if (!w || !p) return;
-    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches || window.innerWidth < 1024) return;
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches || window.innerWidth < 1024)
+      return;
     const cards = p.querySelectorAll<HTMLElement>("[data-card]");
     const rx = gsap.quickTo(p, "rotationX", { duration: 0.9, ease: "power3" });
     const ry = gsap.quickTo(p, "rotationY", { duration: 0.9, ease: "power3" });
@@ -114,10 +165,13 @@ function CollageStack() {
       const ny = (ev.clientY - (r.top + r.height / 2)) / r.height;
       ry(Math.max(-1, Math.min(1, nx)) * 16);
       rx(Math.max(-1, Math.min(1, ny)) * -12);
-      cards.forEach((c, i) => gsap.to(c, { z: 18 + i * 22, x: nx * i * 6, y: ny * i * 4, duration: 0.9, ease: "power3" }));
+      cards.forEach((c, i) =>
+        gsap.to(c, { z: 18 + i * 22, x: nx * i * 6, y: ny * i * 4, duration: 0.9, ease: "power3" }),
+      );
     };
     const leave = () => {
-      rx(0); ry(0);
+      rx(0);
+      ry(0);
       cards.forEach((c) => gsap.to(c, { z: 0, x: 0, y: 0, duration: 1, ease: "power3" }));
     };
     host.addEventListener("pointermove", move);
@@ -128,7 +182,11 @@ function CollageStack() {
     };
   }, []);
   return (
-    <div ref={wrap} aria-hidden className="relative hidden aspect-[6/5] w-[44%] max-w-[600px] shrink-0 [perspective:1200px] lg:block">
+    <div
+      ref={wrap}
+      aria-hidden
+      className="relative hidden aspect-[6/5] h-[min(500px,calc(100%_-_120px))] w-auto max-w-[44%] shrink-0 [perspective:1200px] lg:block"
+    >
       <div ref={plane} className="absolute inset-0 [transform-style:preserve-3d]">
         {STACK.map((c) => (
           <div
@@ -141,7 +199,7 @@ function CollageStack() {
             <img src={c.src} alt={c.alt} className="h-full w-full object-cover" loading="eager" />
           </div>
         ))}
-        <p className="micro absolute -bottom-2 left-[38%] z-[60] -rotate-[3deg] bg-sbs-red px-3 py-1.5 text-white">
+        <p className="micro absolute -bottom-2 left-[38%] z-[60] -rotate-[3deg] whitespace-nowrap bg-sbs-red px-3 py-1.5 text-white">
           Hand-picked in Vancouver
         </p>
       </div>
@@ -152,8 +210,15 @@ function CollageStack() {
 /* small static stack for phones / tablets */
 function MiniStack() {
   return (
-    <div aria-hidden className="flex basis-full gap-2 pt-2 lg:hidden">
-      {["/images/hero/hero-gundam.webp", "/images/hero/levi.webp", "/images/hero/godzilla.webp"].map((src, i) => (
+    <div
+      aria-hidden
+      className="flex basis-full gap-2 pt-2 max-md:[@media(max-height:900px)]:hidden lg:hidden"
+    >
+      {[
+        "/images/hero/hero-gundam.webp",
+        "/images/hero/levi.webp",
+        "/images/hero/godzilla.webp",
+      ].map((src, i) => (
         <div
           key={src}
           className={`h-[72px] w-[92px] overflow-hidden border-[3px] border-white bg-white shadow-lg sm:h-[96px] sm:w-[124px] ${
@@ -184,7 +249,8 @@ const SLIDES: HeroSlide[] = [
           eyebrow="Gunpla & Collectibles · Commercial Drive"
           title={
             <>
-              Gunpla, figures <span className="text-[#FF6B78]">&amp; collectibles</span> in Vancouver
+              Gunpla, figures <span className="text-[#FF6B78]">&amp; collectibles</span> in
+              Vancouver
             </>
           }
           body="Hand-picked by a 21-year toy-trade veteran. Shop online and we ship across Canada, or pick up at the shop."
@@ -306,7 +372,25 @@ const SLIDES: HeroSlide[] = [
   },
 ];
 
+/* the header's real height (it grows while a holiday deadline bar shows) feeds the hero sizes */
+function useHeaderHeightVar() {
+  useEffect(() => {
+    const header = document.querySelector("header");
+    if (!header) return;
+    const root = document.documentElement;
+    const set = () => root.style.setProperty("--sbs-hdr", `${header.offsetHeight}px`);
+    set();
+    const ro = new ResizeObserver(set);
+    ro.observe(header);
+    return () => {
+      ro.disconnect();
+      root.style.removeProperty("--sbs-hdr");
+    };
+  }, []);
+}
+
 export function HomeHero() {
+  useHeaderHeightVar();
   return (
     <HeroStage
       slides={SLIDES}
