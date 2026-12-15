@@ -13,8 +13,12 @@ test("ships in 1–3 business days", () => {
   assert.equal(ship("2027-01-16 10:00"), "2027-01-20"); // Sat → Wed
 });
 
-test("pickup lands on the next pickup day (Mon, Tue, Fri, Sat, Sun)", () => {
-  assert.equal(pickup("2027-01-11 10:00"), "2027-01-15"); // Mon → Thu → Fri
+test("Dec 2026 pickup days: Mon, Tue, Fri, Sat, Sun", () => {
+  assert.equal(pickup("2026-12-07 10:00"), "2026-12-11"); // Mon → Thu → Fri
+});
+
+test("from Jan 2027 pickup days: Mon – Sat (closed Sunday)", () => {
+  assert.equal(pickup("2027-01-11 10:00"), "2027-01-14"); // Mon → Thu
   assert.equal(pickup("2027-01-13 10:00"), "2027-01-18"); // Wed → Mon
   assert.equal(pickup("2027-01-14 10:00"), "2027-01-19"); // Thu → Tue
 });

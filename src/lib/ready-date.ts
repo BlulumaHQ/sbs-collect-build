@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-import { STORE } from "@/config/store";
+import { STORE, storeHoursFor } from "@/config/store";
 import { SUPPLIER_CLOSURES, type SupplierClosure } from "@/config/supplier-closures";
 
 /**
@@ -8,15 +8,13 @@ import { SUPPLIER_CLOSURES, type SupplierClosure } from "@/config/supplier-closu
  * - Shipping: packed and sent Mon–Fri (the supplier's warehouse days) — the site promises
  *   "ships within SHIP_BUSINESS_DAYS business days".
  * - Pickup: ready PICKUP_BUSINESS_DAYS business days later, on the next pickup day
- *   (Mon–Tue 10–6, Fri–Sun 12–5; Wed/Thu closed).
+ *   (Dec 2026: Mon–Tue + Fri–Sun; from Jan 1 2027: Mon–Sat, closed Sunday — see storeHoursFor).
  * Business days skip weekends and supplier closures. These are conservative promises — anything
  * earlier is a bonus the shop tells customers about itself.
  */
 const TZ = "America/Vancouver";
 export const SHIP_BUSINESS_DAYS = 3;
 export const PICKUP_BUSINESS_DAYS = 3;
-/** 0 = Sun … 6 = Sat — Mon, Tue, Fri, Sat, Sun */
-const PICKUP_WEEKDAYS = [0, 1, 2, 5, 6];
 
 function vancouverToday(now: Date): { y: number; m: number; d: number } {
   const parts = new Intl.DateTimeFormat("en-CA", {
@@ -78,7 +76,9 @@ export function estimatedPickupDate(
     PICKUP_BUSINESS_DAYS + 5 * STORE.fulfilmentDelayWeeks,
     closures,
   );
-  while (!PICKUP_WEEKDAYS.includes(date.getUTCDay()) || closed(date, closures)) {
+  const isPickupDay = (d: Date) =>
+    storeHoursFor(isoDay(d)).pickupWeekdays.includes(d.getUTCDay()) && !closed(d, closures);
+  while (!isPickupDay(date)) {
     date.setUTCDate(date.getUTCDate() + 1);
   }
   return date;

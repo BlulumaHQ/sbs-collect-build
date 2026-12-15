@@ -45,15 +45,12 @@ export function StoreInfo() {
             <div>
               <dt className="micro-sm text-muted-foreground">Hours</dt>
               <dd className="mt-2 text-[15px] leading-relaxed">
-                Mon–Tue
-                <br />
-                10:00 AM – 6:00 PM
-                <br />
-                Fri–Sun
-                <br />
-                12:00 – 5:00 PM
-                <br />
-                Wed – Thu Closed
+                {STORE.hours.map((h, i) => (
+                  <span key={h.day}>
+                    {i > 0 && <br />}
+                    {h.day} {h.time}
+                  </span>
+                ))}
               </dd>
             </div>
           </dl>
