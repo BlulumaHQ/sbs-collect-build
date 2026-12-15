@@ -1,6 +1,6 @@
 {
  "shopDomain": "2zzz0q-zy.myshopify.com",
- "generatedAt": "2026-12-15T17:52:57.602Z",
+ "generatedAt": "2026-12-15T18:40:59.469Z",
  "products": [
   {
    "id": "10455198728472",
@@ -1343,7 +1343,7 @@
    "confirmStock": null,
    "createdAt": "2026-10-10T20:44:45Z",
    "description": "The Pokémon Model Kit QUICK!! EEVEE is an easy-to-assemble plastic model with 20 parts, featuring colored molded pieces, an interchangeable face plate, and minimal stickers. It includes a foil sticker and snap-together assembly with no glue or paint needed.",
-   "status": "available",
+   "status": "sold-out",
    "price": 16.99,
    "currency": "CAD",
    "compareAtPrice": 18.99,
