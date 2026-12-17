@@ -47431,21 +47431,6 @@
    "t": 7,
    "rw": 700
   },
-  "https://cdn.shopify.com/s/files/1/1006/2594/0760/files/3e6f8489-d77b-40a0-9367-86378fd48060-L.png?v=1797033816": {
-   "m": "b",
-   "bg": "#292929",
-   "w": 90.53,
-   "h": 90.53,
-   "l": 4.12,
-   "t": 4.53,
-   "rw": 700
-  },
-  "https://cdn.shopify.com/s/files/1/1006/2594/0760/files/6d3d7bee-435b-4ff2-bf56-67618ecd86d8-L.png?v=1797033816": {
-   "m": "c",
-   "x": 50,
-   "y": 50,
-   "rw": 800
-  },
   "https://cdn.shopify.com/s/files/1/1006/2594/0760/files/6927bdc8-d395-436e-ad95-1c56d3cd758e-L.png?v=1797033817": {
    "m": "b",
    "bg": "#e5dcd7",
@@ -48588,6 +48573,216 @@
    "x": 29.17,
    "y": 50,
    "rw": 1300
+  },
+  "https://cdn.shopify.com/s/files/1/1006/2594/0760/files/b01530b6-d7fd-4eec-ac31-6766d6c58604-L.png?v=1797542032": {
+   "m": "b",
+   "bg": "#ffffff",
+   "w": 86,
+   "h": 56.68,
+   "l": 7,
+   "t": 22.25,
+   "rw": 700
+  },
+  "https://cdn.shopify.com/s/files/1/1006/2594/0760/files/d1707dc2-d083-462d-86e2-3d606654d922-L.png?v=1797542032": {
+   "m": "b",
+   "bg": "#f2f2f2",
+   "w": 88.83,
+   "h": 45.22,
+   "l": 5.38,
+   "t": 27.19,
+   "rw": 700
+  },
+  "https://cdn.shopify.com/s/files/1/1006/2594/0760/files/ca889553-2148-40eb-bf1d-eb4cb1ddc55d-L.png?v=1797542033": {
+   "m": "c",
+   "x": 54.44,
+   "y": 50,
+   "rw": 1300
+  },
+  "https://cdn.shopify.com/s/files/1/1006/2594/0760/files/50984807-4374-4705-956a-4ae49902789a-L.png?v=1797542034": {
+   "m": "c",
+   "x": 50,
+   "y": 72.6,
+   "rw": 800
+  },
+  "https://cdn.shopify.com/s/files/1/1006/2594/0760/files/2f2bdc2a-1252-487c-8965-f731154de038-L.png?v=1797542035": {
+   "m": "c",
+   "x": 50,
+   "y": 50,
+   "rw": 800
+  },
+  "https://cdn.shopify.com/s/files/1/1006/2594/0760/files/354a93e1-d6cf-4c85-822f-5befcf746225-L.png?v=1797542035": {
+   "m": "c",
+   "x": 50,
+   "y": 50,
+   "rw": 800
+  },
+  "https://cdn.shopify.com/s/files/1/1006/2594/0760/files/86395bf6-fe96-47ea-bca6-bf28e3989abc-L.png?v=1797542036": {
+   "m": "c",
+   "x": 50,
+   "y": 97.96,
+   "rw": 800
+  },
+  "https://cdn.shopify.com/s/files/1/1006/2594/0760/files/1130400e-9d6b-41f3-ae2d-1a1c94f8996e-L.png?v=1797542037": {
+   "m": "c",
+   "x": 50,
+   "y": 1.82,
+   "rw": 800
+  },
+  "https://cdn.shopify.com/s/files/1/1006/2594/0760/files/37827e73-9aa9-4ec9-9174-70752c2df099-L.png?v=1797542038": {
+   "m": "c",
+   "x": 50,
+   "y": 50,
+   "rw": 800
+  },
+  "https://cdn.shopify.com/s/files/1/1006/2594/0760/files/a78a68d8-189c-4f8c-866b-a4426caef938-L.png?v=1797542038": {
+   "m": "c",
+   "x": 50,
+   "y": 12.73,
+   "rw": 800
+  },
+  "https://cdn.shopify.com/s/files/1/1006/2594/0760/files/e9d1b0df-86e4-45a4-a77e-a84ecce0daef-L.png?v=1797542039": {
+   "m": "c",
+   "x": 50,
+   "y": 50,
+   "rw": 800
+  },
+  "https://cdn.shopify.com/s/files/1/1006/2594/0760/files/a4181b40-431b-4fad-a70d-5bfe76aab791-L.png?v=1797542040": {
+   "m": "c",
+   "x": 50,
+   "y": 50,
+   "rw": 800
+  },
+  "https://cdn.shopify.com/s/files/1/1006/2594/0760/files/1bc9163c-3ecb-4292-b391-ba88d5ffdf07-L.png?v=1797542040": {
+   "m": "b",
+   "bg": "#0c0a0a",
+   "w": 87.59,
+   "h": 87.59,
+   "l": 7,
+   "t": 5.21,
+   "rw": 700
+  },
+  "https://cdn.shopify.com/s/files/1/1006/2594/0760/files/7c36802e-51c9-4aac-9ea3-533cd40ca404-L.png?v=1797542041": {
+   "m": "c",
+   "x": 50,
+   "y": 50,
+   "rw": 800
+  },
+  "https://cdn.shopify.com/s/files/1/1006/2594/0760/files/b1d8ff11-73ba-474d-b912-6faf894ad08d-L.png?v=1797542042": {
+   "m": "c",
+   "x": 98.51,
+   "y": 50,
+   "rw": 1100
+  },
+  "https://cdn.shopify.com/s/files/1/1006/2594/0760/files/59f4ffc5-de53-47b4-9304-3a804d0ba214-L.png?v=1797542043": {
+   "m": "c",
+   "x": 47.14,
+   "y": 50,
+   "rw": 1100
+  },
+  "https://cdn.shopify.com/s/files/1/1006/2594/0760/files/3c11d359-89f4-4fa2-8963-94367b97b361-L.png?v=1797542043": {
+   "m": "c",
+   "x": 50,
+   "y": 50,
+   "rw": 800
+  },
+  "https://cdn.shopify.com/s/files/1/1006/2594/0760/files/0082bc38-2c8d-4311-bbbb-f6fcee8a2f6a-L.png?v=1797542044": {
+   "m": "c",
+   "x": 50,
+   "y": 50,
+   "rw": 800
+  },
+  "https://cdn.shopify.com/s/files/1/1006/2594/0760/files/353ae705-3fda-4910-a3d6-2625481de5c8-L.png?v=1797542045": {
+   "m": "c",
+   "x": 50,
+   "y": 50,
+   "rw": 800
+  },
+  "https://cdn.shopify.com/s/files/1/1006/2594/0760/files/44e920ae-6650-47e8-ba5c-554ee5273ffd-L.png?v=1797542045": {
+   "m": "c",
+   "x": 50,
+   "y": 50,
+   "rw": 800
+  },
+  "https://cdn.shopify.com/s/files/1/1006/2594/0760/files/8db00ddd-5d6e-4b83-9836-dff53de2f537-L.png?v=1797542046": {
+   "m": "c",
+   "x": 37.33,
+   "y": 50,
+   "rw": 1100
+  },
+  "https://cdn.shopify.com/s/files/1/1006/2594/0760/files/1483fe41-ba6c-4a26-8c53-dd3537bcbbf5-L.png?v=1797542047": {
+   "m": "c",
+   "x": 50,
+   "y": 50,
+   "rw": 800
+  },
+  "https://cdn.shopify.com/s/files/1/1006/2594/0760/files/64c60ad2-7e47-4258-8753-d181abfefec0-L_9b5c053e-c679-4a7d-9354-dd8a90852746.png?v=1797542048": {
+   "m": "c",
+   "x": 14.55,
+   "y": 50,
+   "rw": 1000
+  },
+  "https://cdn.shopify.com/s/files/1/1006/2594/0760/files/b03f1fd5-19df-4740-aa97-d0df821cf320-L.png?v=1797542049": {
+   "m": "c",
+   "x": 50,
+   "y": 50,
+   "rw": 800
+  },
+  "https://cdn.shopify.com/s/files/1/1006/2594/0760/files/e2520053-b46b-452c-ad3b-3bae71dd8fc4-L.png?v=1797542049": {
+   "m": "c",
+   "x": 90.91,
+   "y": 50,
+   "rw": 1000
+  },
+  "https://cdn.shopify.com/s/files/1/1006/2594/0760/files/c1cc841c-8451-4e39-9f8d-01a2a67556d2-L.png?v=1797542050": {
+   "m": "c",
+   "x": 50,
+   "y": 50,
+   "rw": 800
+  },
+  "https://cdn.shopify.com/s/files/1/1006/2594/0760/files/c810a944-a6ce-4c4b-924b-c8b832715a87-L.png?v=1797542051": {
+   "m": "c",
+   "x": 42.47,
+   "y": 50,
+   "rw": 1100
+  },
+  "https://cdn.shopify.com/s/files/1/1006/2594/0760/files/8bc0e17e-6667-4bc3-b028-9ef1ff266745-L.png?v=1797542052": {
+   "m": "c",
+   "x": 50,
+   "y": 50,
+   "rw": 800
+  },
+  "https://cdn.shopify.com/s/files/1/1006/2594/0760/files/b72ba407-1455-4c67-8b73-ed373f819e99-L.png?v=1797542053": {
+   "m": "c",
+   "x": 50,
+   "y": 47.27,
+   "rw": 800
+  },
+  "https://cdn.shopify.com/s/files/1/1006/2594/0760/files/4b204f55-fb85-4b35-9121-b442c7bdeea1-L.png?v=1797542053": {
+   "m": "c",
+   "x": 50,
+   "y": 50,
+   "rw": 800
+  },
+  "https://cdn.shopify.com/s/files/1/1006/2594/0760/files/f7557bce-940b-44a3-84d7-1221737c1f54-L.png?v=1797542054": {
+   "m": "b",
+   "bg": "#d9d7d0",
+   "w": 86,
+   "h": 86,
+   "l": 7,
+   "t": 7,
+   "rw": 700
+  },
+  "https://cdn.shopify.com/s/files/1/1006/2594/0760/files/7dcbe571-4fef-4bb4-aea6-84eb09abed89-L.png?v=1797542055": {
+   "m": "c",
+   "x": 50,
+   "y": 50,
+   "rw": 800
+  },
+  "https://cdn.shopify.com/s/files/1/1006/2594/0760/files/4f030756-9810-48ce-80c2-e8d1b53c99c6-L.png?v=1797542056": {
+   "m": "c",
+   "x": 50,
+   "y": 50,
+   "rw": 800
   }
  }
 }
