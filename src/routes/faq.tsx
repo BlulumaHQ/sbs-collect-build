@@ -10,7 +10,7 @@ export const Route = createFileRoute("/faq")({
       {
         name: "description",
         content:
-          "Answers about preorders, payment, currency, shipping across Canada, store pickup in Vancouver and visiting Secret Builders Societyg plans.",
+          "Answers about preorders, payment, currency, shipping across Canada, store pickup in Vancouver and visiting Secret Builders Society on Commercial Drive.",
       },
       { property: "og:title", content: "FAQ | Secret Builders Society" },
       {
