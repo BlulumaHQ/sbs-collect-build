@@ -171,6 +171,7 @@ function PhotoLayer({ slide, strips, dir }: { slide: HeroSlide; strips: number; 
         <div
           key={i}
           data-strip
+          aria-hidden={i === 0 ? undefined : true}
           className="absolute overflow-hidden"
           style={
             dir === "v"
@@ -191,7 +192,7 @@ function PhotoLayer({ slide, strips, dir }: { slide: HeroSlide; strips: number; 
           <img
             data-photo
             src={slide.src}
-            alt={i === 0 ? (slide.alt ?? "") : ""}
+            alt={slide.alt ?? ""}
             className="absolute max-w-none object-cover object-[65%_center]"
             style={
               dir === "v"

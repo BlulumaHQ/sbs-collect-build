@@ -115,31 +115,31 @@ function Copy({
 const STACK = [
   {
     src: "/images/hero/hero-zoids.webp",
-    alt: "",
+    alt: "Zoids model kit sold at Secret Builders Society, Vancouver",
     cls: "left-[2%] top-[14%] w-[52%] aspect-[16/10] -rotate-[9deg]",
     z: 10,
   },
   {
     src: "/images/store/sbs-shop-interior-wide.webp",
-    alt: "",
+    alt: "Inside Secret Builders Society Gundam store on Commercial Drive, Vancouver",
     cls: "right-[0%] top-[4%] w-[54%] aspect-[16/10] rotate-[7deg]",
     z: 20,
   },
   {
     src: "/images/hero/levi.webp",
-    alt: "",
+    alt: "Levi anime figure from Secret Builders Society",
     cls: "left-[8%] bottom-[6%] w-[38%] aspect-[4/5] -rotate-[4deg] bg-[#ece7e6]",
     z: 30,
   },
   {
     src: "/images/hero/hero-gundam.webp",
-    alt: "",
+    alt: "Gunpla Gundam model kit from Secret Builders Society, Vancouver",
     cls: "left-[30%] top-[24%] w-[48%] aspect-[4/3] rotate-[2deg]",
     z: 40,
   },
   {
     src: "/images/hero/godzilla.webp",
-    alt: "",
+    alt: "Godzilla figure from Secret Builders Society",
     cls: "right-[3%] bottom-[4%] w-[30%] aspect-square rotate-[10deg] bg-white",
     z: 50,
   },
@@ -215,17 +215,17 @@ function MiniStack() {
       className="flex basis-full gap-2 pt-2 max-md:[@media(max-height:900px)]:hidden lg:hidden"
     >
       {[
-        "/images/hero/hero-gundam.webp",
-        "/images/hero/levi.webp",
-        "/images/hero/godzilla.webp",
-      ].map((src, i) => (
+        { src: "/images/hero/hero-gundam.webp", alt: "Gunpla Gundam model kit" },
+        { src: "/images/hero/levi.webp", alt: "Levi anime figure" },
+        { src: "/images/hero/godzilla.webp", alt: "Godzilla figure" },
+      ].map(({ src, alt }, i) => (
         <div
           key={src}
           className={`h-[72px] w-[92px] overflow-hidden border-[3px] border-white bg-white shadow-lg sm:h-[96px] sm:w-[124px] ${
             i === 0 ? "-rotate-[5deg]" : i === 1 ? "rotate-[3deg]" : "-rotate-[2deg]"
           }`}
         >
-          <img src={src} alt="" className="h-full w-full object-cover" />
+          <img src={src} alt={alt} className="h-full w-full object-cover" />
         </div>
       ))}
     </div>

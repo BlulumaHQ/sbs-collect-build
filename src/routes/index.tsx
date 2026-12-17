@@ -123,15 +123,15 @@ export const Route = createFileRoute("/")({
   loader: () => fetchHome(),
   head: () => ({
     meta: [
-      { title: "Secret Builders Society | Figures, Model Kits & Collector Goods" },
+      { title: "Gunpla & Gundam Store Vancouver | Secret Builders Society" },
       {
         name: "description",
         content:
-          "Gundam store on Commercial Drive, Vancouver: Gunpla model kits (HG, RG, MG, PG), figures and hobby supplies. Prices in CAD, ships across Canada.",
+          "Gundam store on Commercial Drive, Vancouver and official Bandai retailer: Gunpla kits (HG, RG, MG, PG), figures and hobby supplies. Ships across Canada.",
       },
       {
         property: "og:title",
-        content: "Secret Builders Society | Figures, Model Kits & Collector Goods",
+        content: "Gunpla & Gundam Store Vancouver | Secret Builders Society",
       },
       {
         property: "og:description",
