@@ -1,6 +1,6 @@
 {
  "shopDomain": "2zzz0q-zy.myshopify.com",
- "generatedAt": "2026-12-16T23:30:59.871Z",
+ "generatedAt": "2026-12-17T03:20:40.841Z",
  "products": [
   {
    "id": "10455198728472",
@@ -191848,7 +191848,7 @@
    "confirmStock": null,
    "createdAt": "2026-12-16T23:30:23Z",
    "description": "“Go beyond your limits. The Red Wings will blaze a trail to a new battlefield.”\n\nMain sprue × 29\n(*The gold sprues are fully painted)\n\nBase sprue × 4\n\nAlloy articulated frame × 1 set\n\nDecals × 2\n\n- Manufacturer: ZEN of collectible\n\n- Series: No Series",
-   "status": "available",
+   "status": "sold-out",
    "price": 71.99,
    "currency": "CAD",
    "compareAtPrice": null,
