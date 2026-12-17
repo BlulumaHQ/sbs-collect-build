@@ -1,6 +1,6 @@
 {
  "shopDomain": "2zzz0q-zy.myshopify.com",
- "generatedAt": "2026-12-17T03:20:40.841Z",
+ "generatedAt": "2026-12-17T18:05:56.597Z",
  "products": [
   {
    "id": "10455198728472",
@@ -185586,84 +185586,6 @@
    "hoverFrame": null
   },
   {
-   "id": "10685672259864",
-   "handle": "plamod-preorder-jt06043",
-   "title": "Game Edition Imperial Fists Champion with Plasma Incinerator, Bolt Pistol and Chainsword",
-   "vendor": "JOYTOY",
-   "category": "Character Goods",
-   "subcategory": null,
-   "series": "Warhammer 40K",
-   "franchise": null,
-   "grade": null,
-   "gundamSeries": null,
-   "newArrival": null,
-   "featured": null,
-   "hot": null,
-   "confirmStock": null,
-   "createdAt": "2026-12-12T00:03:33Z",
-   "description": "Bring the unyielding might of the Seventh Legion to your display shelf with this meticulously crafted action figure. Standing on the front lines of tactical warfare, this champion of the Imperial Fists is designed for collectors and tabletop enthusiasts who demand exceptional fidelity and precise recreations from Warhammer 40,000: Space Marine 2.\n\n- Manufacturer: JOYTOY\n\n- Series: Warhammer 40K\n\n- Expected release: 2027-03\n\n- Pre-order closes: 2026-12-16",
-   "status": "preorder",
-   "price": 81.99,
-   "currency": "CAD",
-   "compareAtPrice": null,
-   "sku": "JT06043",
-   "upc": "6927054406043",
-   "variantId": "53718387917080",
-   "image": "https://cdn.shopify.com/s/files/1/1006/2594/0760/files/ea773674-6483-41a5-8a2b-7550ca37a364-L.png?v=1797033814",
-   "images": [
-    "https://cdn.shopify.com/s/files/1/1006/2594/0760/files/ea773674-6483-41a5-8a2b-7550ca37a364-L.png?v=1797033814"
-   ],
-   "estimatedRelease": "2027-03",
-   "preorderDeadline": null,
-   "staffPick": null,
-   "frame": {
-    "m": "c",
-    "x": 50,
-    "y": 50,
-    "rw": 800
-   },
-   "hoverFrame": null
-  },
-  {
-   "id": "10685672325400",
-   "handle": "plamod-preorder-jt06036",
-   "title": "Game Edition Blood Angels Assault Intercessor with Chainsword and Bolt Pistol",
-   "vendor": "JOYTOY",
-   "category": "Character Goods",
-   "subcategory": null,
-   "series": "Warhammer 40K",
-   "franchise": null,
-   "grade": null,
-   "gundamSeries": null,
-   "newArrival": null,
-   "featured": null,
-   "hot": null,
-   "confirmStock": null,
-   "createdAt": "2026-12-12T00:03:34Z",
-   "description": "Bring the fierce loyalty and martial fury of the Sons of Sanguinius to your collection with this exquisitely crafted action figure. Inspired by the relentless frontline shock troops featured in Warhammer 40,000: Space Marine II, this collectible captures the iconic crimson and gold heraldry of the Blood Angels Chapter, complete with weathered armor details that reflect the grim realities of eternal war.\n\n- Manufacturer: JOYTOY\n\n- Series: Warhammer 40K\n\n- Expected release: 2027-03\n\n- Pre-order closes: 2026-12-16",
-   "status": "preorder",
-   "price": 67.99,
-   "currency": "CAD",
-   "compareAtPrice": null,
-   "sku": "JT06036",
-   "upc": "6927054406036",
-   "variantId": "53718388179224",
-   "image": "https://cdn.shopify.com/s/files/1/1006/2594/0760/files/5a340413-d745-43bf-aacc-056f6be6fc32-L.png?v=1797033815",
-   "images": [
-    "https://cdn.shopify.com/s/files/1/1006/2594/0760/files/5a340413-d745-43bf-aacc-056f6be6fc32-L.png?v=1797033815"
-   ],
-   "estimatedRelease": "2027-03",
-   "preorderDeadline": null,
-   "staffPick": null,
-   "frame": {
-    "m": "c",
-    "x": 50,
-    "y": 50,
-    "rw": 800
-   },
-   "hoverFrame": null
-  },
-  {
    "id": "10685672358168",
    "handle": "plamod-preorder-jt05978",
    "title": "Space Wolves MkX Helmet & Display Stand",
@@ -190735,7 +190657,7 @@
    "confirmStock": null,
    "createdAt": "2026-12-16T23:29:16Z",
    "description": "Sealed case of 8 / 原箱 8 入\nEach box contains the whole set.\n每一箱都包含整套。\nBring home the adorable charm of Twisted Wonderland with the Fuwa Kororin 6 plush collection! These super cute, round, and fluffy mascots feature your favorite characters in an irresistibly huggable form. Each plush comes with an attached ball chain, making them perfect for clipping onto your bag, keys, or displaying as a delightful decoration.\nThis particular set, \"Fuwa Kororin 6,\" is actually part of the second volume of the Twisted Wonderland Fuwa Kororin plush charm mascots.\nIncluded in this set are beloved characters:\n- Azul Ashengrotto\n- Jade Leech\n- Floyd Leech\n- Vil Schoenheit\n- Epel Felmier\n- Rook Hunt\nSpecifications:\n- Height: Approximately 90mm (3.5 inches)\n- Material: Polyester\n\n- Manufacturer: MAX LIMITED\n\n- Series: Disney Twisted-Wonderland",
-   "status": "available",
+   "status": "sold-out",
    "price": 143.99,
    "currency": "CAD",
    "compareAtPrice": null,
