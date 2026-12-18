@@ -101,9 +101,24 @@ export function guideJsonLd(slug: GuideMeta["slug"]): object[] {
       "@context": "https://schema.org",
       "@type": "BreadcrumbList",
       itemListElement: [
-        { "@type": "ListItem", position: 1, name: "Home", item: "/" },
-        { "@type": "ListItem", position: 2, name: "Guides", item: "/guides" },
-        { "@type": "ListItem", position: 3, name: guide.title },
+        {
+          "@type": "ListItem",
+          position: 1,
+          name: "Home",
+          item: "https://secretbuilderssociety.ca/",
+        },
+        {
+          "@type": "ListItem",
+          position: 2,
+          name: "Guides",
+          item: "https://secretbuilderssociety.ca/guides",
+        },
+        {
+          "@type": "ListItem",
+          position: 3,
+          name: guide.title,
+          item: `https://secretbuilderssociety.ca${guide.path}`,
+        },
       ],
     },
   ];

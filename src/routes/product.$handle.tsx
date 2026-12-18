@@ -24,74 +24,12 @@ import { JsonLd } from "@/components/JsonLd";
 import { DeadlineNotice } from "@/components/commerce/DeadlineNotice";
 import { TrustLine } from "@/components/commerce/TrustLine";
 import { gradeName, gundamSeriesName } from "@/commerce/attributes";
-
-/** Meta description: the Shopify description when there is one, else the attribute summary. */
-function metaDescription(p: CommerceProduct): string {
-  const text = p.description?.replace(/\s+/g, " ").trim();
-  if (!text) return productSummary(p);
-  return text.length > 155 ? `${text.slice(0, 152).replace(/\s+\S*$/, "")}…` : text;
-}
-
-const AVAILABILITY: Record<CommerceProduct["status"], string> = {
-  available: "https://schema.org/InStock",
-  "last-one": "https://schema.org/LimitedAvailability",
-  preorder: "https://schema.org/PreOrder",
-  "sold-out": "https://schema.org/OutOfStock",
-};
-
-/** schema.org Product for rich results (price, availability, brand, GTIN). */
-function breadcrumbSchema(product: CommerceProduct) {
-  return {
-    "@context": "https://schema.org",
-    "@type": "BreadcrumbList",
-    itemListElement: [
-      { "@type": "ListItem", position: 1, name: "Home", item: "/" },
-      { "@type": "ListItem", position: 2, name: "Shop", item: "/shop" },
-      {
-        "@type": "ListItem",
-        position: 3,
-        name: product.category,
-        item: `/shop/${product.categorySlug}`,
-      },
-      { "@type": "ListItem", position: 4, name: product.title },
-    ],
-  };
-}
-
-function productSchema(p: CommerceProduct) {
-  return {
-    "@context": "https://schema.org",
-    "@type": "Product",
-    name: p.title,
-    image: p.images.length ? p.images : [p.image],
-    description: metaDescription(p),
-    ...(p.sku ? { sku: p.sku } : {}),
-    ...(p.upc && /^\d{12,14}$/.test(p.upc) ? { gtin: p.upc } : {}),
-    ...(p.vendor ? { brand: { "@type": "Brand", name: p.vendor } } : {}),
-    category: p.subcategory ?? p.category,
-    offers: {
-      "@type": "Offer",
-      price: p.price.toFixed(2),
-      priceCurrency: p.currency,
-      availability: AVAILABILITY[p.status],
-      itemCondition: "https://schema.org/NewCondition",
-      seller: { "@type": "Organization", name: STORE.name },
-    },
-  };
-}
-
-/** Factual one-line summary built only from verified catalogue attributes. */
-function productSummary(p: CommerceProduct): string {
-  const parts = [
-    p.grade && p.grade !== "OTHER" ? `${gradeName(p.grade)} (${p.grade})` : null,
-    p.scale ? `${p.scale} scale` : null,
-  ]
-    .filter(Boolean)
-    .join(", ");
-  const kind = p.subcategory ?? p.category;
-  const from = p.series ? ` from ${p.series}` : "";
-  return `${p.title}${p.vendor && !/^others?$/i.test(p.vendor) ? ` by ${p.vendor}` : ""}${parts ? ` — ${parts}` : ""}. ${kind}${from}. Official licensed product. Prices in ${p.currency} — ships across Canada or pick up in ${STORE.city}.`;
-}
+import {
+  metaDescription,
+  productBreadcrumbs,
+  productSchema,
+  productSummary,
+} from "@/lib/structured-data";
 
 /** Grades we recommend to first-time builders (snap-fit, simple). */
 const BEGINNER_GRADES = new Set(["EG", "HG", "SD"]);
@@ -201,7 +139,7 @@ function ProductDetailPage() {
 
   return (
     <>
-      <JsonLd data={[productSchema(product), breadcrumbSchema(product)]} />
+      <JsonLd data={[productSchema(product), productBreadcrumbs(product)]} />
       <div className="container-sbs py-8 lg:py-12">
         <Breadcrumbs
           items={[
