@@ -57,7 +57,9 @@ export function GundamGrades({ index }: { index: string }) {
                     className="max-h-full max-w-full object-contain object-left transition-transform duration-300 group-hover:scale-[1.04]"
                   />
                 </span>
-                <span className="micro-sm mt-4 block text-foreground transition-colors group-hover:text-sbs-red">{g.name}</span>
+                <span className="micro-sm mt-4 block text-foreground transition-colors group-hover:text-sbs-red">
+                  {g.name}
+                </span>
                 <span className="mt-1 block text-[13px] text-muted-foreground">
                   {SCALE[g.code]} · {BLURB[g.code]}
                 </span>

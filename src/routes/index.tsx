@@ -148,7 +148,7 @@ export const Route = createFileRoute("/")({
 });
 
 function HomePage() {
-  const { featured, newArrivals, preorders, onSale, total } = Route.useLoaderData();
+  const { hero, featured, newArrivals, preorders, onSale, total } = Route.useLoaderData();
   // Thin categories (e.g. a handful of apparel items) stay in the menu but not on the home grid.
   const categories = useVisibleCategories().filter((c) => c.count >= 10);
   const newCount = useSiteSummary().newArrivals;
@@ -159,7 +159,7 @@ function HomePage() {
 
   return (
     <>
-      <HomeHero />
+      <HomeHero hero={hero} />
       <InfoStrip />
 
       {/* 03 — SHOP BY CATEGORY */}

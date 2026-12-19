@@ -3,7 +3,7 @@
 mode "sale"  = shows only products that have a compare-at price in Shopify. No marked-down stock, no slide.
 mode "theme" = shows in-stock products that match; makes no discount claim.
 The first matching event of the day wins (IP days come before long seasons); "on-sale-now" fills the gaps.
-`query` is where the button goes: {"sale": true} or {"q": "..."}.
+`query` is where the button goes: {"sale": true}, {"maxPrice": 50} or {"q": "..."}.
 """
 import datetime as dt
 
@@ -71,7 +71,7 @@ def year_events(y):
     if y in LUNAR_NEW_YEAR:
         n = LUNAR_NEW_YEAR[y]
         add("lunar-new-year", n - 12 * day, n + 3 * day, "theme", "Lunar New Year", "A lucky red build.",
-            "Red kits and figures to start the year.", "Shop the shelf", {"q": "red"},
+            "Red kits and figures to start the year.", "Shop Gunpla", {"q": "gundam"},
             r"sazabi|char'?s|\bred\b|lucky|sangoku")
     add("valentines", D(y, 2, 9), D(y, 2, 14), "theme", "Valentine's Day", "Better than roses.",
         "Small figures and plush that last longer than flowers.", "Shop figures", {"q": "nendoroid"},
@@ -97,12 +97,12 @@ def year_events(y):
         "Kits that fit on a desk and in a student budget.", "Shop beginner kits", {"q": "entry grade"},
         r"ENTRY GRADE|\bHG\b|\bSD\b", 40)
     add("halloween", D(y, 10, 17), D(y, 10, 31), "theme", "Halloween", "Monsters, boxed.",
-        "Devils, kaiju and things that live in the dark.", "Shop figures", {"q": "chainsaw"},
+        "Devils, kaiju and things that live in the dark.", "Shop figures", {"q": "godzilla"},
         r"chainsaw|godzilla|berserk|evangelion|silent hill|ghoul")
     add("black-friday", bf - 4 * day, bf + 3 * day, "sale", "Black Friday – Cyber Monday", "Black Friday.",
         "Every marked-down kit and figure in one place.", "Shop the sale", sale)
     add("gift-season", bf + 4 * day, D(y, 12, 17), "theme", "Holiday gifts", "Gifts under $50.",
-        "Kits and figures that are easy to wrap.", "Shop gifts", {"q": "entry grade"}, None, 50)
+        "Kits and figures that are easy to wrap.", "Shop under $50", {"maxPrice": 50}, None, 50)
     add("boxing-early", D(y, 12, 18), D(y, 12, 23), "sale", "Early Boxing Week", "Boxing Week, early.",
         "Marked-down kits and figures you can order today.", "Shop the sale", sale)
     add("boxing-week", D(y, 12, 24), D(y, 12, 31), "sale", "Boxing Week", "Boxing Week.",

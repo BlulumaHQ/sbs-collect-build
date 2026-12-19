@@ -167,12 +167,6 @@
    "h": 750,
    "bg": "#1f3d4a"
   },
-  "39f022e3d4af": {
-   "img": "/images/hero/auto/gundam-assemble-expansion-pack-01-39f022.webp",
-   "w": 746,
-   "h": 667,
-   "bg": "#1f3d4a"
-  },
   "de83ab0d1da6": {
    "img": "/images/hero/auto/dragon-ball-z-grandista-broly-de83ab.webp",
    "w": 659,
@@ -190,12 +184,6 @@
    "w": 700,
    "h": 435,
    "bg": "#2c2f3a"
-  },
-  "be4bd57fac21": {
-   "img": "/images/hero/auto/kwistal-fwenz-jujustu-kaisen-battle-ready-be4bd5.webp",
-   "w": 506,
-   "h": 497,
-   "bg": "#3a2a4d"
   }
  }
 }

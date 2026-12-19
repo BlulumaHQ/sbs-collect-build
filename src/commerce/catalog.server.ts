@@ -325,34 +325,6 @@ export function getProductsByIds(ids: string[]): CommerceProduct[] {
     .filter((p): p is CommerceProduct => Boolean(p));
 }
 
-/**
- * Hero "On Our Shelf": products tagged `hot` first, then the shop's own
- * in-stock listings (not the Plamod supplier feed), Gundam first.
- */
-export function getHotProducts(limit = 3): CommerceProduct[] {
-  const inStock = listed.filter((p) => p.status === "available" || p.status === "last-one");
-  const tagged = inStock.filter((p) => p.hot);
-  const own = inStock
-    .filter((p) => !p.hot && !p.supplierFeed)
-    .sort(
-      (a, b) =>
-        Number(b.franchise === "Gundam") - Number(a.franchise === "Gundam") || b.price - a.price,
-    );
-  return [...tagged, ...own].slice(0, limit);
-}
-
-/** Gundam Assemble (Bandai tabletop game) — starter set first, then expansions, then the rest. */
-export function getGundamAssembleProducts(limit = 3): CommerceProduct[] {
-  const rank = (t: string) => (/starter/i.test(t) ? 0 : /expansion/i.test(t) ? 1 : 2);
-  return listed
-    .filter(
-      (p) =>
-        /gundam assemble/i.test(p.title) && (p.status === "available" || p.status === "last-one"),
-    )
-    .sort((a, b) => rank(a.title) - rank(b.title) || a.title.localeCompare(b.title))
-    .slice(0, limit);
-}
-
 export function getCategories(): CommerceCategory[] {
   return CATEGORY_ORDER.map((name) => {
     const items = listed.filter((p) => p.category === name);

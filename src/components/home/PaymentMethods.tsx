@@ -31,8 +31,8 @@ export function PaymentMethods({ tone = "light" }: { tone?: "light" | "dark" }) 
         </div>
       </div>
       <p className="hidden max-w-md text-xs leading-relaxed md:block">
-        Payments are processed securely by Shopify. We accept major credit cards, Shop Pay,
-        Apple Pay and Google Pay. Prices in CAD.
+        Payments are processed securely by Shopify. We accept major credit cards, Shop Pay, Apple
+        Pay and Google Pay. Prices in CAD.
       </p>
     </div>
   );

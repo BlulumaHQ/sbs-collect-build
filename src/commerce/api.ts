@@ -8,6 +8,7 @@ import type { CommerceCategory, CommerceProduct } from "@/types/commerce";
 import type { ShopSearch } from "@/commerce/search-schema";
 import { paginate, type CatalogPage } from "@/commerce/query";
 import * as catalog from "@/commerce/catalog.server";
+import { getHero } from "@/commerce/hero.server";
 
 export type CatalogScope =
   | { kind: "all" }
@@ -86,8 +87,7 @@ export const fetchSiteSummary = createServerFn({ method: "GET" }).handler(
 
 /** Everything the home page lists. */
 export const fetchHome = createServerFn({ method: "GET" }).handler(async () => ({
-  hot: catalog.getHotProducts(3),
-  assemble: catalog.getGundamAssembleProducts(3),
+  hero: getHero(),
   newArrivals: catalog.getNewArrivals(8),
   featured: catalog.getFeaturedProducts(),
   preorders: catalog.getPreorderProducts().slice(0, 4),

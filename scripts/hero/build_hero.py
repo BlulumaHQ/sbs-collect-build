@@ -62,6 +62,25 @@ def fetch(url: str) -> Image.Image:
         return Image.open(io.BytesIO(r.read()))
 
 
+def largest_piece(mask) -> int:
+    """Size in pixels of the biggest connected area."""
+    seen, best = np.zeros_like(mask), 0
+    for y0, x0 in zip(*np.where(mask)):
+        if seen[y0, x0]:
+            continue
+        stack, n = [(y0, x0)], 0
+        seen[y0, x0] = True
+        while stack:
+            y, x = stack.pop()
+            n += 1
+            for yy, xx in ((y + 1, x), (y - 1, x), (y, x + 1), (y, x - 1)):
+                if 0 <= yy < mask.shape[0] and 0 <= xx < mask.shape[1] and mask[yy, xx] and not seen[yy, xx]:
+                    seen[yy, xx] = True
+                    stack.append((yy, xx))
+        best = max(best, n)
+    return best
+
+
 def check(im: Image.Image):
     """Why this cut-out can't be used, or None."""
     a = np.asarray(im)[:, :, 3] > 110
@@ -84,6 +103,10 @@ def check(im: Image.Image):
     ratio = np.ptp(xs) / np.ptp(ys)
     if ratio > 2.4 or ratio < 0.28:
         return "awkward shape"
+    # Box + loose parts, text captions, four photos in one: not one clean product
+    lab = np.asarray(im.getchannel("A").resize((200, max(1, round(200 * h / w))))) > 110
+    if largest_piece(lab) / max(1, lab.sum()) < 0.88:
+        return "several separate pieces"
     return None
 
 
@@ -140,6 +163,7 @@ def clean_title(t: str) -> str:
     t = re.sub(r"<[^>]*>|＜[^＞]*＞|\[[^\]]*\]|【[^】]*】", " ", t)
     t = re.sub(r"\((?:re-?release|repeat|re-?run)[^)]*\)", " ", t, flags=re.I)
     t = re.sub(r"\(([^)]*anniversary[^)]*)\)", " ", t, flags=re.I)
+    t = re.sub(r"\((?![^)]*ver)[^)]*\)\s*$", " ", t, flags=re.I)  # "(One Piece -Elbaph Arc- 3)"
     t = re.sub(r"\s+-\s*(.+?)-?\s*$", r": \1", t)
     return re.sub(r"\s+", " ", t).strip(" -:") or t
 
@@ -241,7 +265,7 @@ def pick_preorders(products, old):
 
 
 def pick_event(ev, products):
-    cats = {"Figures", "Model Kits", "Blind Boxes", "Plush", "Character Goods"}
+    cats = {"Figures", "Model Kits", "Plush", "Character Goods"}
     pool = [p for p in products if p["status"] == "available" and p.get("sku") and not p.get("heroSkip")
             and p["category"] in cats and not blocked(p)
             and not re.search(r"Pack of|Sealed Case", p["title"])
