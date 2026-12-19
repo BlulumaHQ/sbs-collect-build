@@ -38,6 +38,7 @@
     ["apothecary|oshi no ko|sailor moon|cardcaptor", 5]
   ],
   "mecha": "gundam|gunpla|zaku|patlabor|macross|zoids|getter|mazinger|code geass|evangelion|daltanious|transformers|mechagodzilla|robot spirits",
-  "block": "bunny|succubus|swimsuit|bikini|lingerie|naked|nude|undress|cheerleader|maid ver|beach queens|bath|18\\+|adult|r18|heavy damage|bust mode|doll outfit|parts set|-chan (?:\\w+ )*costume|bondage|ntr|nurse ver|to love",
+  "weak": "lookup|mega cat|huggy|mascot|keychain|acrylic|noodle stopper|prize|hello! good smile",
+  "block": "gamemap|domiterior|expansion pack|paint pack|history box|decal|display base|action base|option parts|replica hat|newtype cover|a\\.t\\.k\\. girl|nendoroid more|bunny|succubus|swimsuit|bikini|lingerie|naked|nude|undress|cheerleader|maid ver|beach queens|bath|18\\+|adult|r18|heavy damage|bust mode|doll outfit|parts set|-chan (?:\\w+ )*costume|bondage|ntr|nurse ver|to love",
   "backdrops": ["#22304f", "#1f3d4a", "#5a1724", "#2c2f3a", "#3a2a4d"]
 }

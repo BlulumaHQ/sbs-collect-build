@@ -202,7 +202,8 @@ def score_pre(p):
     d = deadline(p)
     left = (d - TODAY).days if d else 30
     s = ip_weight(p) * 10
-    s += 14 if 45 <= p["price"] <= 320 else 4 if p["price"] < 45 else -25
+    s += 14 if 60 <= p["price"] <= 320 else 0 if p["price"] < 60 else -25
+    s -= 25 if re.search(CFG["weak"], p["title"], re.I) else 0
     s += 12 if 2 <= left <= 10 else 5 if left <= 21 else 0
     try:
         age = (TODAY - dt.date.fromisoformat(p["createdAt"][:10])).days
@@ -281,7 +282,8 @@ def pick_event(ev, products):
     def rank(p):
         off = 1 - p["price"] / p["compareAtPrice"] if p.get("compareAtPrice") else 0
         jitter = int(hashlib.md5((week + p["sku"]).encode()).hexdigest(), 16) % 12
-        return ip_weight(p) * 2 + off * 60 + min(p["price"], 120) / 6 + jitter
+        weak = 25 if re.search(CFG["weak"], p["title"], re.I) else 0
+        return ip_weight(p) * 2 - weak + off * 60 + min(p["price"], 120) / 6 + jitter
 
     out, keys = [], {}
     for p in sorted(pool, key=rank, reverse=True)[:30]:

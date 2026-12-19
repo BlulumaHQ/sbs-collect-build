@@ -98,7 +98,7 @@ def year_events(y):
         r"ENTRY GRADE|\bHG\b|\bSD\b", 40)
     add("halloween", D(y, 10, 17), D(y, 10, 31), "theme", "Halloween", "Monsters, boxed.",
         "Devils, kaiju and things that live in the dark.", "Shop figures", {"q": "godzilla"},
-        r"chainsaw|godzilla|berserk|evangelion|silent hill|ghoul")
+        r"chainsaw|godzilla|berserk|silent hill|ghoul|kaiju")
     add("black-friday", bf - 4 * day, bf + 3 * day, "sale", "Black Friday – Cyber Monday", "Black Friday.",
         "Every marked-down kit and figure in one place.", "Shop the sale", sale)
     add("gift-season", bf + 4 * day, D(y, 12, 17), "theme", "Holiday gifts", "Gifts under $50.",
