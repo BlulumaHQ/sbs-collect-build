@@ -78,7 +78,7 @@ function Copy({
 function Layout({ copy, stage }: { copy: ReactNode; stage: ReactNode }) {
   return (
     <div className="container-sbs relative flex h-full flex-col justify-end pb-[68px] lg:justify-center lg:pb-14 lg:pt-4">
-      <div className="relative mb-4 mt-4 min-h-0 flex-1 lg:absolute lg:bottom-14 lg:left-[46%] lg:right-5 lg:top-6 lg:m-0">
+      <div className="relative mb-4 mt-4 min-h-0 flex-1 lg:absolute lg:bottom-14 lg:left-[46%] lg:right-[min(20px,calc((1360px-100vw)*0.36))] lg:top-6 lg:m-0">
         {stage}
       </div>
       {copy}
