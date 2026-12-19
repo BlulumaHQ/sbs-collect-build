@@ -1,0 +1,43 @@
+{
+  "model": "birefnet-general",
+  "pins": ["BAS84190", "BAS84160", "BAS84157"],
+  "titles": {
+    "BAS84190": "Gundam Zero",
+    "BAS84160": "Tanjiro Kamado: Awakening to the Transparent World",
+    "BAS84157": "Ingram No. 2 + Type 98 Command Vehicle"
+  },
+  "popular": [
+    ["gundam|gunpla|zaku|\\bRX-", 10],
+    ["one piece", 9],
+    ["dragon ball|goku|vegeta|z-fighters", 9],
+    ["demon slayer|kimetsu", 9],
+    ["pok[eé]mon", 9],
+    ["naruto", 8],
+    ["jujutsu", 8],
+    ["chainsaw man", 8],
+    ["evangelion", 8],
+    ["hatsune miku|snow miku", 8],
+    ["godzilla", 8],
+    ["hunter.?hunter", 7],
+    ["frieren", 7],
+    ["attack on titan", 7],
+    ["my hero academia", 7],
+    ["star wars", 7],
+    ["transformers|optimus", 7],
+    ["fullmetal", 6],
+    ["jojo", 6],
+    ["monster hunter", 6],
+    ["cyberpunk", 6],
+    ["code geass", 6],
+    ["bleach", 6],
+    ["elden ring|nightreign", 6],
+    ["spy.?family|haikyu|blue lock|solo leveling|dandadan", 6],
+    ["power rangers|sentai|kamen rider|ultraman", 5],
+    ["honkai|genshin|arknights|blue archive|nikke", 5],
+    ["patlabor|macross|zoids|daltanious|getter|mazinger", 5],
+    ["apothecary|oshi no ko|sailor moon|cardcaptor", 5]
+  ],
+  "mecha": "gundam|gunpla|zaku|patlabor|macross|zoids|getter|mazinger|code geass|evangelion|daltanious|transformers|mechagodzilla|robot spirits",
+  "block": "bunny|succubus|swimsuit|bikini|lingerie|naked|nude|undress|cheerleader|maid ver|beach queens|bath|18\\+|adult|r18|heavy damage|bust mode|doll outfit|parts set|-chan (?:\\w+ )*costume|bondage|ntr|nurse ver|to love",
+  "backdrops": ["#22304f", "#1f3d4a", "#5a1724", "#2c2f3a", "#3a2a4d"]
+}

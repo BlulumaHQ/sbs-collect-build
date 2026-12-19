@@ -144,6 +144,9 @@ export function mapProduct(node, shopName = "", previous = new Map()) {
     featured: tags.some((t) => t.toLowerCase() === "featured") || null,
     // Home hero "On Our Shelf" picks
     hot: tags.some((t) => t.toLowerCase() === "hot") || null,
+    // Home hero: `hero-pin` = always show this pre-order, `hero-skip` = never (scripts/hero/build_hero.py)
+    ...(tags.some((t) => t.toLowerCase() === "hero-pin") ? { heroPin: true } : {}),
+    ...(tags.some((t) => t.toLowerCase() === "hero-skip") ? { heroSkip: true } : {}),
     // Supplier has only a few left: product page says we confirm the order (tag set by the Plamod sync)
     confirmStock: tags.some((t) => t.toLowerCase() === "confirm-stock") || null,
     createdAt: node.createdAt ?? null,

@@ -1,0 +1,48 @@
+name: Update home hero
+
+# Picks the pre-order and seasonal slides by itself (scripts/hero/build_hero.py). Free: no AI tokens.
+on:
+  schedule:
+    - cron: "40 12 * * *" # 4:40 AM Vancouver, before the shop wakes up
+    - cron: "20 0 * * *" # 4:20 PM Vancouver, after the afternoon Plamod sync (and a second chance)
+  workflow_dispatch:
+  push:
+    paths:
+      - "scripts/hero/**"
+      - ".github/workflows/hero.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: hero-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  hero:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/cache@v4
+        with:
+          path: ~/.u2net
+          key: rembg-birefnet-general-v1
+      - run: pip install --quiet "rembg[cpu]==2.0.67" pillow numpy
+      - name: Pick slides and cut out the photos
+        run: python scripts/hero/build_hero.py | tee -a "$GITHUB_STEP_SUMMARY"
+      - name: Photo probe
+        if: hashFiles('scripts/hero/probe/ids.txt') != '' && github.ref != 'refs/heads/main'
+        run: python scripts/hero/probe/probe.py
+      - name: Commit if the hero changed
+        run: |
+          git config user.name "SBS Hero"
+          git config user.email "sony@bluluma.com"
+          git add -A src/data/hero-slides.json public/images/hero scripts/hero/probe 2>/dev/null || true
+          git diff --cached --quiet && { echo "No change"; exit 0; }
+          git commit -qm "Update home hero"
+          for i in 1 2 3; do git pull --rebase -q && git push && exit 0; sleep 5; done
+          exit 1
