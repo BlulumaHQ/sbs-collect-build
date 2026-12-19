@@ -24,7 +24,7 @@
   },
   {
    "sku": "BAS84157",
-   "title": "Ingram No. 2 + Type 98 Command Vehicle",
+   "title": "Ingram No. 2 + Type 98 Command Vehicle",
    "closes": "2026-12-23",
    "first": "2026-12-18",
    "why": "pinned",
@@ -35,7 +35,7 @@
   },
   {
    "sku": "BAS84430",
-   "title": "Shamrock Cerberus (One Piece: Elbaph Arc- 3)",
+   "title": "Shamrock Cerberus",
    "closes": "2026-12-27",
    "first": "2026-12-18",
    "why": "score 126",
@@ -84,10 +84,10 @@
     {
      "sku": "5074321",
      "title": "GUNDAM ASSEMBLE EXPANSION PACK 01",
-     "img": "/images/hero/auto/gundam-assemble-expansion-pack-01-39f022.webp",
-     "w": 746,
-     "h": 667,
-     "bg": "#1f3d4a"
+     "img": "/images/hero/auto/gundam-assemble-expansion-pack-01-8f82e9.webp",
+     "w": 761,
+     "h": 469,
+     "bg": "#2c2f3a"
     },
     {
      "sku": "BPR74354",
@@ -106,12 +106,12 @@
      "bg": "#2c2f3a"
     },
     {
-     "sku": "JAXX81866",
-     "title": "Kwistal Fwenz: Jujustu Kaisen (Battle Ready)",
-     "img": "/images/hero/auto/kwistal-fwenz-jujustu-kaisen-battle-ready-be4bd5.webp",
-     "w": 506,
-     "h": 497,
-     "bg": "#3a2a4d"
+     "sku": "BPR71876",
+     "title": "DIGIMON ADVENTURE DIGIVICE FIGURE ANGEMON",
+     "img": "/images/hero/auto/digimon-adventure-digivice-figure-angemon-b7f2b7.webp",
+     "w": 838,
+     "h": 1000,
+     "bg": "#1f3d4a"
     }
    ]
   }
@@ -184,6 +184,27 @@
    "w": 700,
    "h": 435,
    "bg": "#2c2f3a"
+  },
+  "39f022e3d4af": {
+   "bad": "several separate pieces"
+  },
+  "8f82e9c8e135": {
+   "img": "/images/hero/auto/gundam-assemble-expansion-pack-01-8f82e9.webp",
+   "w": 761,
+   "h": 469,
+   "bg": "#2c2f3a"
+  },
+  "aa40a98c2022": {
+   "bad": "too small"
+  },
+  "a41696845407": {
+   "bad": "too small"
+  },
+  "b7f2b775fbe5": {
+   "img": "/images/hero/auto/digimon-adventure-digivice-figure-angemon-b7f2b7.webp",
+   "w": 838,
+   "h": 1000,
+   "bg": "#1f3d4a"
   }
  }
 }
