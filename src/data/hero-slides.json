@@ -82,12 +82,12 @@
    },
    "items": [
     {
-     "sku": "5074321",
-     "title": "GUNDAM ASSEMBLE EXPANSION PACK 01",
-     "img": "/images/hero/auto/gundam-assemble-expansion-pack-01-8f82e9.webp",
-     "w": 761,
-     "h": 469,
-     "bg": "#2c2f3a"
+     "sku": "5074319",
+     "title": "GUNDAM ASSEMBLE STARTER SET 01",
+     "img": "/images/hero/auto/gundam-assemble-starter-set-01-1e1df1.webp",
+     "w": 787,
+     "h": 459,
+     "bg": "#22304f"
     },
     {
      "sku": "BPR74354",
@@ -104,14 +104,6 @@
      "w": 700,
      "h": 435,
      "bg": "#2c2f3a"
-    },
-    {
-     "sku": "BPR71876",
-     "title": "DIGIMON ADVENTURE DIGIVICE FIGURE ANGEMON",
-     "img": "/images/hero/auto/digimon-adventure-digivice-figure-angemon-b7f2b7.webp",
-     "w": 838,
-     "h": 1000,
-     "bg": "#1f3d4a"
     }
    ]
   }
@@ -188,23 +180,17 @@
   "39f022e3d4af": {
    "bad": "several separate pieces"
   },
-  "8f82e9c8e135": {
-   "img": "/images/hero/auto/gundam-assemble-expansion-pack-01-8f82e9.webp",
-   "w": 761,
-   "h": 469,
-   "bg": "#2c2f3a"
-  },
   "aa40a98c2022": {
    "bad": "too small"
   },
   "a41696845407": {
    "bad": "too small"
   },
-  "b7f2b775fbe5": {
-   "img": "/images/hero/auto/digimon-adventure-digivice-figure-angemon-b7f2b7.webp",
-   "w": 838,
-   "h": 1000,
-   "bg": "#1f3d4a"
+  "1e1df173566e": {
+   "img": "/images/hero/auto/gundam-assemble-starter-set-01-1e1df1.webp",
+   "w": 787,
+   "h": 459,
+   "bg": "#22304f"
   }
  }
 }
