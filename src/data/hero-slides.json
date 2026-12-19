@@ -37,7 +37,7 @@
    "sku": "BAS84430",
    "title": "Shamrock Cerberus",
    "closes": "2026-12-27",
-   "first": "2026-12-18",
+   "first": "2026-12-19",
    "why": "score 126",
    "img": "/images/hero/auto/shamrock-cerberus-one-piece-elbaph-arc-3-d5d7d0.webp",
    "w": 729,
@@ -48,7 +48,7 @@
    "sku": "BAS84042",
    "title": "PICCOLO",
    "closes": "2026-12-23",
-   "first": "2026-12-18",
+   "first": "2026-12-19",
    "why": "score 121",
    "img": "/images/hero/auto/piccolo-83f967.webp",
    "w": 409,
@@ -59,7 +59,7 @@
    "sku": "BAS84183",
    "title": "POWER",
    "closes": "2026-12-23",
-   "first": "2026-12-18",
+   "first": "2026-12-19",
    "why": "score 111",
    "img": "/images/hero/auto/power-53c780.webp",
    "w": 388,
@@ -82,12 +82,12 @@
    },
    "items": [
     {
-     "sku": "5074319",
-     "title": "GUNDAM ASSEMBLE STARTER SET 01",
-     "img": "/images/hero/auto/gundam-assemble-starter-set-01-1e1df1.webp",
-     "w": 787,
-     "h": 459,
-     "bg": "#22304f"
+     "sku": "5072027",
+     "title": "MGSD DESTINY GUNDAM",
+     "img": "/images/hero/auto/mgsd-destiny-gundam-6c1f3f.webp",
+     "w": 762,
+     "h": 596,
+     "bg": "#3a2a4d"
     },
     {
      "sku": "BPR74354",
@@ -186,11 +186,14 @@
   "a41696845407": {
    "bad": "too small"
   },
-  "1e1df173566e": {
-   "img": "/images/hero/auto/gundam-assemble-starter-set-01-1e1df1.webp",
-   "w": 787,
-   "h": 459,
-   "bg": "#22304f"
+  "a757d5c71cf4": {
+   "bad": "too small"
+  },
+  "6c1f3f695622": {
+   "img": "/images/hero/auto/mgsd-destiny-gundam-6c1f3f.webp",
+   "w": 762,
+   "h": 596,
+   "bg": "#3a2a4d"
   }
  }
 }
