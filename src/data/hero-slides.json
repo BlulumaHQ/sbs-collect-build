@@ -1,0 +1,201 @@
+{
+ "preorders": [
+  {
+   "sku": "BAS84190",
+   "title": "Gundam Zero",
+   "closes": "2026-12-23",
+   "first": "2026-12-18",
+   "why": "pinned",
+   "img": "/images/hero/auto/gundam-zero-fee013.webp",
+   "w": 429,
+   "h": 744,
+   "bg": "#2a3555"
+  },
+  {
+   "sku": "BAS84160",
+   "title": "Tanjiro Kamado: Awakening to the Transparent World",
+   "closes": "2026-12-23",
+   "first": "2026-12-18",
+   "why": "pinned",
+   "img": "/images/hero/auto/tanjiro-kamado-awakening-to-the-transparent-world-1e46f3.webp",
+   "w": 494,
+   "h": 653,
+   "bg": "#2a5543"
+  },
+  {
+   "sku": "BAS84157",
+   "title": "Ingram No. 2 + Type 98 Command Vehicle",
+   "closes": "2026-12-23",
+   "first": "2026-12-18",
+   "why": "pinned",
+   "img": "/images/hero/auto/ingram-2nd-with-special-command-vehicle-type98-1f5fc4.webp",
+   "w": 531,
+   "h": 528,
+   "bg": "#1f3d4a"
+  },
+  {
+   "sku": "BAS84430",
+   "title": "Shamrock Cerberus (One Piece: Elbaph Arc- 3)",
+   "closes": "2026-12-27",
+   "first": "2026-12-18",
+   "why": "score 126",
+   "img": "/images/hero/auto/shamrock-cerberus-one-piece-elbaph-arc-3-d5d7d0.webp",
+   "w": 729,
+   "h": 542,
+   "bg": "#1f3d4a"
+  },
+  {
+   "sku": "BAS84042",
+   "title": "PICCOLO",
+   "closes": "2026-12-23",
+   "first": "2026-12-18",
+   "why": "score 121",
+   "img": "/images/hero/auto/piccolo-83f967.webp",
+   "w": 409,
+   "h": 676,
+   "bg": "#5a1724"
+  },
+  {
+   "sku": "BAS84183",
+   "title": "POWER",
+   "closes": "2026-12-23",
+   "first": "2026-12-18",
+   "why": "score 111",
+   "img": "/images/hero/auto/power-53c780.webp",
+   "w": 388,
+   "h": 750,
+   "bg": "#1f3d4a"
+  }
+ ],
+ "events": [
+  {
+   "id": "boxing-early-2026",
+   "start": "2026-12-18",
+   "end": "2026-12-23",
+   "mode": "sale",
+   "eyebrow": "Early Boxing Week",
+   "title": "Boxing Week, early.",
+   "body": "Marked-down kits and figures you can order today.",
+   "cta": "Shop the sale",
+   "query": {
+    "sale": true
+   },
+   "items": [
+    {
+     "sku": "5074321",
+     "title": "GUNDAM ASSEMBLE EXPANSION PACK 01",
+     "img": "/images/hero/auto/gundam-assemble-expansion-pack-01-39f022.webp",
+     "w": 746,
+     "h": 667,
+     "bg": "#1f3d4a"
+    },
+    {
+     "sku": "BPR74354",
+     "title": "DRAGON BALL Z Grandista-BROLY",
+     "img": "/images/hero/auto/dragon-ball-z-grandista-broly-de83ab.webp",
+     "w": 659,
+     "h": 1000,
+     "bg": "#2c2f3a"
+    },
+    {
+     "sku": "5069371",
+     "title": "Pokemon Select Series 61 Mega Rayquaza Model Kit",
+     "img": "/images/hero/auto/pokemon-select-series-61-mega-rayquaza-model-kit-d84b0a.webp",
+     "w": 700,
+     "h": 435,
+     "bg": "#2c2f3a"
+    },
+    {
+     "sku": "JAXX81866",
+     "title": "Kwistal Fwenz: Jujustu Kaisen (Battle Ready)",
+     "img": "/images/hero/auto/kwistal-fwenz-jujustu-kaisen-battle-ready-be4bd5.webp",
+     "w": 506,
+     "h": 497,
+     "bg": "#3a2a4d"
+    }
+   ]
+  }
+ ],
+ "history": [
+  {
+   "sku": "BAS84190",
+   "first": "2026-12-18"
+  },
+  {
+   "sku": "BAS84160",
+   "first": "2026-12-18"
+  },
+  {
+   "sku": "BAS84157",
+   "first": "2026-12-18"
+  }
+ ],
+ "photos": {
+  "fee013b66acf": {
+   "img": "/images/hero/auto/gundam-zero-fee013.webp",
+   "w": 429,
+   "h": 744,
+   "bg": "#2a3555"
+  },
+  "1e46f31097f0": {
+   "img": "/images/hero/auto/tanjiro-kamado-awakening-to-the-transparent-world-1e46f3.webp",
+   "w": 494,
+   "h": 653,
+   "bg": "#2a5543"
+  },
+  "1f5fc4f9e14c": {
+   "img": "/images/hero/auto/ingram-2nd-with-special-command-vehicle-type98-1f5fc4.webp",
+   "w": 531,
+   "h": 528,
+   "bg": "#1f3d4a"
+  },
+  "d5d7d03cc297": {
+   "img": "/images/hero/auto/shamrock-cerberus-one-piece-elbaph-arc-3-d5d7d0.webp",
+   "w": 729,
+   "h": 542,
+   "bg": "#1f3d4a"
+  },
+  "83f96780f8f4": {
+   "img": "/images/hero/auto/piccolo-83f967.webp",
+   "w": 409,
+   "h": 676,
+   "bg": "#5a1724"
+  },
+  "53c7800d342c": {
+   "img": "/images/hero/auto/power-53c780.webp",
+   "w": 388,
+   "h": 750,
+   "bg": "#1f3d4a"
+  },
+  "39f022e3d4af": {
+   "img": "/images/hero/auto/gundam-assemble-expansion-pack-01-39f022.webp",
+   "w": 746,
+   "h": 667,
+   "bg": "#1f3d4a"
+  },
+  "de83ab0d1da6": {
+   "img": "/images/hero/auto/dragon-ball-z-grandista-broly-de83ab.webp",
+   "w": 659,
+   "h": 1000,
+   "bg": "#2c2f3a"
+  },
+  "8ca92dc18c0e": {
+   "bad": "cropped at the top"
+  },
+  "8b9abbff74f0": {
+   "bad": "cropped at the top"
+  },
+  "d84b0a66ee69": {
+   "img": "/images/hero/auto/pokemon-select-series-61-mega-rayquaza-model-kit-d84b0a.webp",
+   "w": 700,
+   "h": 435,
+   "bg": "#2c2f3a"
+  },
+  "be4bd57fac21": {
+   "img": "/images/hero/auto/kwistal-fwenz-jujustu-kaisen-battle-ready-be4bd5.webp",
+   "w": 506,
+   "h": 497,
+   "bg": "#3a2a4d"
+  }
+ }
+}
